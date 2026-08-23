@@ -1,6 +1,10 @@
 # PopTracker pack for the Pokemon Legends Arceus Manual APWorld
 ## Version Compatibility
-Version 1.0.0.0 is designed to work with the APWorld available in [this message.](https://discord.com/channels/1097532591650910289/1155150756622643260/1516882545906684205)
+
+| Pack Version | APWorld Version |
+| :---: | :---: |
+| 1.0.0.1 | v1.06 |
+| 1.0.0.0 | [This APWorld.](https://discord.com/channels/1097532591650910289/1155150756622643260/1516882545906684205) |
 
 
 ## Installation
