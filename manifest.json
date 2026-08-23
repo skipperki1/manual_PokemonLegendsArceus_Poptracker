@@ -4,7 +4,7 @@
   // for more info on the manifest check: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md#manifest
   "name": "Pokemon Legends: Arceus Poptracker",
   "game_name": "Manual_PLA_Miro",
-  "package_version": "1.0.0.0",
+  "package_version": "1.0.0.1",
   "package_uid": "PokemonLegendsArceusTracker",
   "author": "skipperki1",
   "min_poptracker_version": "0.25.9",
