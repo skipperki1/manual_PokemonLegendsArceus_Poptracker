@@ -1,54 +1,898 @@
 [
   {
-    "name": "Example Parent",
+    "name": "Coronet Highlands",
+    "access_rules": ["CHAcc"],
     "children": [
       {
-        "name": "Example Location 1",
-        "access_rules": [
-          //read as: progressive_2 or toggle
-          "progressive_2",
-          "toggle"
-        ],
+        "name": "Cloudcap Pass - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
         "sections": [
           {
-            "name": "Example Section 1",
-            "item_count": 1
+            "name": "Machop",
+            "chest_unopened_img": "images/items/Pokemon/Machop.png",
+            "access_rules": [
+              "$rate1"
+            ]
           },
           {
-            "name": "Example Section 2",
-            "item_count": 3
+            "name": "Machoke",
+            "chest_unopened_img": "images/items/Pokemon/Machoke.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Elekid",
+            "chest_unopened_img": "images/items/Pokemon/Elekid.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Electabuzz",
+            "chest_unopened_img": "images/items/Pokemon/Electabuzz.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Luxio",
+            "chest_unopened_img": "images/items/Pokemon/Luxio.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Luxray",
+            "chest_unopened_img": "images/items/Pokemon/Luxray.png",
+            "access_rules": [
+              "$rate5,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Gligar",
+            "chest_unopened_img": "images/items/Pokemon/Gligar.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Burmy (Sand Cloak)",
+            "chest_unopened_img": "images/items/Pokemon/BurmySand.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Wormadam (Sand Cloak)",
+            "chest_unopened_img": "images/items/Pokemon/WormadamSand.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Graveler",
+            "chest_unopened_img": "images/items/Pokemon/Graveler.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|S"
+            ]
+          },
+          {
+            "name": "Nosepass",
+            "chest_unopened_img": "images/items/Pokemon/Nosepass.png",
+            "access_rules": [
+              "$rate1"
+            ]
           }
         ],
         "map_locations": [
           {
-            "map": "map1",
-            "x": 1750,
-            "y": 700
-          },
-          {
-            "map": "map2",
-            "x": 1000,
-            "y": 500
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
           }
         ]
       },
       {
-        "name": "Example Location 2",
-        "access_rules": [
-          //read as: progressive_toggle_2 and has more than 4 consumable
-          "progressive_toggle_2, $has_more_then_n_consumable|4"
-        ],
+        "name": "Sacred Plaza - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
         "sections": [
           {
-            "name": "Example Section 1",
-            "item_count": 1
+            "name": "Geodude",
+            "chest_unopened_img": "images/items/Pokemon/Geodude.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Graveler",
+            "ref": "Cloudcap Pass - Spawns/Graveler"
+          },
+          {
+            "name": "Rhyhorn",
+            "chest_unopened_img": "images/items/Pokemon/Rhyhorn.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Rhydon",
+            "chest_unopened_img": "images/items/Pokemon/Rhydon.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Shinx",
+            "chest_unopened_img": "images/items/Pokemon/Shinx.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Luxio",
+            "ref": "Cloudcap Pass - Spawns/Luxio"
+          },
+          {
+            "name": "Luxray",
+            "ref": "Cloudcap Pass - Spawns/Luxray"
+          },
+          {
+            "name": "Gastly - Night",
+            "chest_unopened_img": "images/items/Pokemon/Gastly.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Haunter - Night",
+            "chest_unopened_img": "images/items/Pokemon/Haunter.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|B"
+            ]
           }
         ],
         "map_locations": [
           {
-            "map": "map1",
-            "x": 1500,
-            "y": 400
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Sacred Plaza - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Voltorb",
+            "chest_unopened_img": "images/items/Pokemon/Voltorb.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Chingling",
+            "chest_unopened_img": "images/items/Pokemon/Chingling.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Chimecho",
+            "chest_unopened_img": "images/items/Pokemon/Chimecho.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|B"
+            ]
+          },
+          {
+            "name": "Rotom",
+            "chest_unopened_img": "images/items/Pokemon/Rotom.png",
+            "access_rules": [
+              "$rate4,$ProgBalls|7,Food3,Stun1,CHAcc",
+              "$rate4,$Cakes|M|B,CHAcc"
+            ]
+          },
+          {
+            "name": "Misdreavus - Night",
+            "chest_unopened_img": "images/items/Pokemon/Misdreavus.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Burmy (Sand Cloak)",
+            "ref": "Cloudcap Pass - Spawns/Burmy (Sand Cloak)"
+          },
+          {
+            "name": "Wormadam (Sand Cloak)",
+            "ref": "Cloudcap Pass - Spawns/Wormadam (Sand Cloak)"
+          },
+          {
+            "name": "Nosepass",
+            "ref": "Cloudcap Pass - Spawns/Nosepass"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Celestica Ruins - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Geodude",
+            "ref": "Sacred Plaza - Spawns 1/Nosepass"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Cloudcap Pass - Spawns/Graveler"
+          },
+          {
+            "name": "Bronzor - Day",
+            "chest_unopened_img": "images/items/Pokemon/Bronzor.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Bronzong - Day",
+            "chest_unopened_img": "images/items/Pokemon/Bronzong.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,CHAcc",
+              "$rate3,$Cakes|S,CHAcc"
+            ]
+          },
+          {
+            "name": "Bonsly",
+            "chest_unopened_img": "images/items/Pokemon/Bonsly.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Sudowoodo",
+            "chest_unopened_img": "images/items/Pokemon/Sudowoodo.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,CHAcc",
+              "$rate3,$Cakes|S,CHAcc"
+            ]
+          },
+          {
+            "name": "Gastly - Night",
+            "ref": "Sacred Plaza - Spawns 1/Gastly - Night"
+          },
+          {
+            "name": "Haunter - Night",
+            "ref": "Sacred Plaza - Spawns 1/Haunter - Night"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Celestica Ruins - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Misdreavus - Night",
+            "ref": "Sacred Plaza - Spawns 2/Misdreavus - Night"
+          },
+          {
+            "name": "Gligar",
+            "ref": "Cloudcap Pass - Spawns/Gligar"
+          },
+          {
+            "name": "Nosepass",
+            "ref": "Cloudcap Pass - Spawns/Nosepass"
+          },
+          {
+            "name": "Burmy (Sand Cloak)",
+            "ref": "Cloudcap Pass - Spawns/Burmy (Sand Cloak)"
+          },
+          {
+            "name": "Wormadam (Sand Cloak)",
+            "ref": "Cloudcap Pass - Spawns/Wormadam (Sand Cloak)"
+          },
+          {
+            "name": "Voltorb",
+            "ref": "Sacred Plaza - Spawns 2/Voltorb"
+          },
+          {
+            "name": "Rotom",
+            "ref": "Sacred Plaza - Spawns 2/Rotom"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Stonetooth Rows - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Bronzor - Day",
+            "ref": "Celestica Ruins - Spawns 1/Bronzor - Day"
+          },
+          {
+            "name": "Bronzong - Day",
+            "ref": "Celestica Ruins - Spawns 1/Bronzong - Day"
+          },
+          {
+            "name": "Rotom",
+            "ref": "Sacred Plaza - Spawns 2/Rotom"
+          },
+          {
+            "name": "Misdreavus - Night",
+            "ref": "Sacred Plaza - Spawns 2/Misdreavus - Night"
+          },
+          {
+            "name": "Burmy (Sand Cloak)",
+            "ref": "Cloudcap Pass - Spawns/Burmy (Sand Cloak)"
+          },
+          {
+            "name": "Wormadam (Sand Cloak)",
+            "ref": "Cloudcap Pass - Spawns/Wormadam (Sand Cloak)"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Cloudcap Pass - Spawns/Graveler"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Bolderoll Ravine - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Machop",
+            "ref": "Cloudcap Pass - Spawns/Machop"
+          },
+          {
+            "name": "Machoke",
+            "ref": "Cloudcap Pass - Spawns/Machoke"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Sacred Plaza - Spawns 1/Geodude"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Cloudcap Pass - Spawns/Graveler"
+          },
+          {
+            "name": "Gastly - Night",
+            "ref": "Sacred Plaza - Spawns 1/Gastly - Night"
+          },
+          {
+            "name": "Haunter - Night",
+            "ref": "Sacred Plaza - Spawns 1/Haunter - Night"
+          },
+          {
+            "name": "Cherubi",
+            "chest_unopened_img": "images/items/Pokemon/Cherubi.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Cherrim",
+            "chest_unopened_img": "images/items/Pokemon/Cherrim.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|H|S"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Primeval Grotto - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Scyther",
+            "chest_unopened_img": "images/items/Pokemon/Scyther.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1,CHAcc",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Bronzor",
+            "ref": "Celestica Ruins - Spawns 1/Bronzor - Day"
+          },
+          {
+            "name": "Bronzong",
+            "ref": "Celestica Ruins - Spawns 1/Bronzong - Day"
+          },
+          {
+            "name": "Gligar",
+            "ref": "Cloudcap Pass - Spawns/Gligar"
+          },
+          {
+            "name": "Nosepass",
+            "ref": "Cloudcap Pass - Spawns/Nosepass"
+          },
+          {
+            "name": "Sneasel (Hisui)",
+            "chest_unopened_img": "images/items/Pokemon/SneaselH.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1,CHAcc",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Cherubi",
+            "ref": "Bolderoll Ravine - Spawns/Cherubi"
+          },
+          {
+            "name": "Cherrim",
+            "ref": "Bolderoll Ravine - Spawns/Cherrim"
+          },
+          {
+            "name": "Gyarados",
+            "chest_unopened_img": "images/items/Pokemon/Gyarados.png",
+            "access_rules": [
+              "$rate5,$Cakes|G|B,Basculegion"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Celestica Trail - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Onix",
+            "chest_unopened_img": "images/items/Pokemon/Onix.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Rhyhorn",
+            "ref": "Sacred Plaza - Spawns 1/Rhyhorn"
+          },
+          {
+            "name": "Rhydon",
+            "ref": "Sacred Plaza - Spawns 1/Rhydon"
+          },
+          {
+            "name": "Stunky",
+            "chest_unopened_img": "images/items/Pokemon/Stunky.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Skuntank",
+            "chest_unopened_img": "images/items/Pokemon/Skuntank.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Hippopotas",
+            "chest_unopened_img": "images/items/Pokemon/Hippopotas.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Hippowdon",
+            "chest_unopened_img": "images/items/Pokemon/Hippowdon.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Celestica Trail - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Sneasel (Hisui)",
+            "ref": "Primeval Grotto - Spawns/Sneasel (Hisui)"
+          },
+          {
+            "name": "Chimecho",
+            "ref": "Sacred Plaza - Spawns 2/Chimecho"
+          },
+          {
+            "name": "Magnezone",
+            "chest_unopened_img": "images/items/Pokemon/Magnezone.png",
+            "access_rules": [
+              "$rate5,$Cakes|S,Featherball3,CHAcc"
+            ]
+          },
+          {
+            "name": "Burmy (Sand Cloak)",
+            "ref": "Cloudcap Pass - Spawns/Burmy (Sand Cloak)"
+          },
+          {
+            "name": "Wormadam (Sand Cloak)",
+            "ref": "Cloudcap Pass - Spawns/Wormadam (Sand Cloak)"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Cloudcap Pass - Spawns/Graveler"
+          },
+          {
+            "name": "Magikarp",
+            "chest_unopened_img": "images/items/Pokemon/Magikarp.png",
+            "access_rules": [
+              "$rate1,CHAcc,Basculegion"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Clamberclaw Cliffs - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Geodude - Day",
+            "ref": "Sacred Plaza - Spawns 1/Geodude"
+          },
+          {
+            "name": "Graveler - Day",
+            "ref": "Cloudcap Pass - Spawns/Graveler"
+          },
+          {
+            "name": "Gligar",
+            "ref": "Cloudcap Pass - Spawns/Gligar"
+          },
+          {
+            "name": "Gible",
+            "chest_unopened_img": "images/items/Pokemon/Gible.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|H|G|B"
+            ]
+          },
+          {
+            "name": "Bronzor",
+            "ref": "Celestica Ruins - Spawns 1/Bronzor - Day"
+          },
+          {
+            "name": "Bronzong",
+            "ref": "Celestica Ruins - Spawns 1/Bronzong - Day"
+          },
+          {
+            "name": "Gastly - Night",
+            "ref": "Sacred Plaza - Spawns 1/Gastly - Night"
+          },
+          {
+            "name": "Haunter - Night",
+            "ref": "Sacred Plaza - Spawns 1/Haunter - Night"
+          },
+          {
+            "name": "Magnezone",
+            "ref": "Celestica Trail - Spawns 2/Magnezone"
+          },
+          {
+            "name": "Burmy (Sand Cloak)",
+            "ref": "Cloudcap Pass - Spawns/Burmy (Sand Cloak)"
+          },
+          {
+            "name": "Wormadam (Sand Cloak)",
+            "ref": "Cloudcap Pass - Spawns/Wormadam (Sand Cloak)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Lonely Spring - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Psyduck",
+            "chest_unopened_img": "images/items/Pokemon/Psyduck.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Golduck",
+            "chest_unopened_img": "images/items/Pokemon/Golduck.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Carnivine",
+            "chest_unopened_img": "images/items/Pokemon/Carnivine.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|S"
+            ]
+          },
+          {
+            "name": "Cherubi",
+            "ref": "Bolderoll Ravine - Spawns/Cherubi"
+          },
+          {
+            "name": "Cherrim",
+            "ref": "Bolderoll Ravine - Spawns/Cherrim"
+          },
+          {
+            "name": "Bronzor",
+            "ref": "Celestica Ruins - Spawns 1/Bronzor - Day"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Sonorous Path - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Teddiursa",
+            "chest_unopened_img": "images/items/Pokemon/Teddiursa.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Ursaring",
+            "chest_unopened_img": "images/items/Pokemon/Ursaring.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Heracross",
+            "chest_unopened_img": "images/items/Pokemon/Heracross.png",
+            "access_rules": [
+              "$rate4,$ProgBalls|7,Food3,Stun1",
+              "$rate4,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Shinx",
+            "ref": "Sacred Plaza - Spawns 1/Shinx"
+          },
+          {
+            "name": "Luxio",
+            "ref": "Cloudcap Pass - Spawns/Luxio"
+          },
+          {
+            "name": "Luxray",
+            "ref": "Cloudcap Pass - Spawns/Luxray"
+          },
+          {
+            "name": "Bronzor",
+            "ref": "Celestica Ruins - Spawns 1/Bronzor - Day"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Fabled Spring - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Cleffa",
+            "chest_unopened_img": "images/items/Pokemon/Cleffa.png",
+            "access_rules": [
+              "$rate1,Basculegion",
+              "$rate1,Sneasler",
+              "$rate1,Braviary"
+            ]
+          },
+          {
+            "name": "Clefairy",
+            "chest_unopened_img": "images/items/Pokemon/Clefairy.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,Basculegion",
+              "$rate3,$ProgBalls|4,Food2,Sneasler",
+              "$rate3,$ProgBalls|4,Food2,Braviary",
+              "$rate3,$Cakes|H,Basculegion",
+              "$rate3,$Cakes|H,Sneasler",
+              "$rate3,$Cakes|H,Braviary"
+            ]
+          },
+          {
+            "name": "Budew",
+            "chest_unopened_img": "images/items/Pokemon/Budew.png",
+            "access_rules": [
+              "$rate1,Sneasler",
+              "$rate1,Braviary",
+              "$rate1,Basculegion"
+            ]
+          },
+          {
+            "name": "Roselia",
+            "chest_unopened_img": "images/items/Pokemon/Budew.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,Sneasler",
+              "$rate3,$Cakes|M|H|S,Sneasler",
+              "$rate3,$ProgBalls|4,Food2,Braviary",
+              "$rate3,$Cakes|M|H|S,Braviary",
+              "$rate3,$ProgBalls|4,Food2,Basculegion",
+              "$rate3,$Cakes|M|H|S,Basculegion"
+            ]
+          },
+          {
+            "name": "Magnezone",
+            "ref": "Celestica Trail - Spawns 2/Magnezone"
+          },
+          {
+            "name": "Burmy (Sand Cloak)",
+            "ref": "Cloudcap Pass - Spawns/Burmy (Sand Cloak)"
+          },
+          {
+            "name": "Wormadam (Sand Cloak)",
+            "ref": "Cloudcap Pass - Spawns/Wormadam (Sand Cloak)"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Cloudcap Pass - Spawns/Graveler"
+          },
+          {
+            "name": "Basculin",
+            "chest_unopened_img": "images/items/Pokemon/Basculin.png",
+            "access_rules": [
+              "$rate1,Basculegion"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Ancient Quarry - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Geodude",
+            "ref": "Sacred Plaza - Spawns 1/Geodude"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Cloudcap Pass - Spawns/Graveler"
+          },
+          {
+            "name": "Stunky",
+            "ref": "Celestica Trail - Spawns 1/Stunky"
+          },
+          {
+            "name": "Basculin",
+            "chest_unopened_img": "images/items/Pokemon/Basculin.png",
+            "access_rules": [
+              "$rate1,Basculegion"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Alpha 1",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Ambipom",
+            "chest_unopened_img": "images/items/Pokemon/Ambipom.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2",
+              "$rate3A,$Cakes|M|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 292,
+            "y": 698,
+            "shape": "trapezoid"
           }
         ]
       }
