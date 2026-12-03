@@ -1,0 +1,1680 @@
+[
+  {
+    "name": "Obsidian Fieldlands",
+    "access_rules": ["OFAcc"],
+    "children": [
+      {
+        "name": "Aspiration Hill - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Bidoof",
+            "chest_unopened_img": "images/items/Pokemon/Bidoof.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Starly - Day",
+            "chest_unopened_img": "images/items/Pokemon/Starly.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Shinx",
+            "chest_unopened_img": "images/items/Pokemon/Shinx.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Wurmple",
+            "chest_unopened_img": "images/items/Pokemon/Wurmple.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Drifloon - Night",
+            "chest_unopened_img": "images/items/Pokemon/Drifloon.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Pichu",
+            "chest_unopened_img": "images/items/Pokemon/Pichu.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 268,
+            "y": 150
+          }
+        ]
+      },
+      {
+        "name": "Floaro Gardens - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Shinx",
+            "ref": "Aspiration Hill - Spawns/Shinx"
+          },
+          {
+            "name": "Wurmple",
+            "ref": "Aspiration Hill - Spawns/Wurmple"
+          },
+          {
+            "name": "Silcoon - Day",
+            "chest_unopened_img": "images/items/Pokemon/Silcoon.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Beautifly - Day",
+            "chest_unopened_img": "images/items/Pokemon/Beautifly.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Cascoon - Night",
+            "chest_unopened_img": "images/items/Pokemon/Cascoon.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Dustox - Night",
+            "chest_unopened_img": "images/items/Pokemon/Dustox.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Pichu",
+            "ref": "Aspiration Hill - Spawns/Pichu"
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Aspiration Hill - Spawns/Drifloon - Night"
+          },
+          {
+            "name": "Wormadam (Plant Cloak)",
+            "chest_unopened_img": "images/items/Pokemon/WormadamPlant.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 80,
+            "y": 106
+          }
+        ]
+      },
+      {
+        "name": "Lake Verity - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Luxio",
+            "chest_unopened_img": "images/items/Pokemon/Luxio.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Luxray",
+            "chest_unopened_img": "images/items/Pokemon/Luxray.png",
+            "access_rules": [
+              "$rate5,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Drifblim - Night",
+            "chest_unopened_img": "images/items/Pokemon/Drifblim.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|B"
+            ]
+          },
+          {
+            "name": "Magikarp",
+            "chest_unopened_img": "images/items/Pokemon/Magikarp.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Gyarados",
+            "chest_unopened_img": "images/items/Pokemon/Gyarados.png",
+            "access_rules": [
+              "$rate5,$Cakes|G|B,Basculegion",
+              "$rate5,$Cakes|G|B,OFAcc,Featherball3"
+            ]
+          },
+          {
+            "name": "Wormadam (Plant Cloak)",
+            "ref": "Floaro Gardens - Spawns/Wormadam (Plant Cloak)"
+          },
+          {
+            "name": "Staraptor",
+            "chest_unopened_img": "images/items/Pokemon/Staraptor.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|7,Food3,Stun1,Sneasler",
+              "$rate2,$ProgBalls|7,Food3,Stun1,Braviary",
+              "$rate2,$ProgBalls|7,Food3,Stun1,Featherball3",
+              "$rate2,$Cakes|H|G|B,Sneasler",
+              "$rate2,$Cakes|H|G|B,Braviary",
+              "$rate2,$Cakes|H|G|B,Featherball3"
+            ]
+          },
+          {
+            "name": "Togekiss",
+            "chest_unopened_img": "images/items/Pokemon/Togekiss.png",
+            "access_rules": [
+              "$rate5,$Cakes|H|G|B,Featherball1,Sneasler"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 86,
+            "y": 274
+          }
+        ]
+      },
+      {
+        "name": "Horseshoe Plains - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Bidoof",
+            "ref": "Aspiration Hill - Spawns/Bidoof"
+          },
+          {
+            "name": "Starly - Day",
+            "ref": "Aspiration Hill - Spawns/Starly - Day"
+          },
+          {
+            "name": "Wurmple",
+            "ref": "Aspiration Hill - Spawns/Wurmple"
+          },
+          {
+            "name": "Cascoon - Night",
+            "ref": "Floaro Gardens - Spawns/Cascoon - Night"
+          },
+          {
+            "name": "Eevee",
+            "chest_unopened_img": "images/items/Pokemon/Eevee.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Ponyta",
+            "chest_unopened_img": "images/items/Pokemon/Ponyta.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Buizel",
+            "chest_unopened_img": "images/items/Pokemon/Buizel.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Mime Jr.",
+            "chest_unopened_img": "images/items/Pokemon/Mime Jr.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Aspiration Hill - Spawns/Drifloon - Night"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 428,
+            "y": 110
+          }
+        ]
+      },
+      {
+        "name": "Grueling Grove - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Combee",
+            "chest_unopened_img": "images/items/Pokemon/Combee.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Beautifly - Day",
+            "ref": "Floaro Gardens - Spawns/Beautifly - Day"
+          },
+          {
+            "name": "Dustox - Night",
+            "ref": "Floaro Gardens - Spawns/Dustox - Night"
+          },
+          {
+            "name": "Mothim",
+            "chest_unopened_img": "images/items/Pokemon/Mothim.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|H|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 588,
+            "y": 68
+          }
+        ]
+      },
+      {
+        "name": "Worn Bridge - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Geodude",
+            "chest_unopened_img": "images/items/Pokemon/Geodude.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Buizel",
+            "ref": "Horseshoe Plains - Spawns/Buizel"
+          },
+          {
+            "name": "Starly - Day",
+            "ref": "Aspiration Hill - Spawns/Starly - Day"
+          },
+          {
+            "name": "Zubat - Night",
+            "chest_unopened_img": "images/items/Pokemon/Zubat.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Aspiration Hill - Spawns/Drifloon - Night"
+          },
+          {
+            "name": "Burmy (Plant Cloak)",
+            "chest_unopened_img": "images/items/Pokemon/BurmyPlant.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 544,
+            "y": 214
+          }
+        ]
+      },
+      {
+        "name": "Deertrack Path - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Kricketot",
+            "chest_unopened_img": "images/items/Pokemon/Kricketot.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Munchlax",
+            "chest_unopened_img": "images/items/Pokemon/Munchlax.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Starly - Day",
+            "ref": "Aspiration Hill - Spawns/Starly - Day"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Worn Bridge - Spawns/Geodude"
+          },
+          {
+            "name": "Zubat - Night",
+            "ref": "Worn Bridge - Spawns/Zubat - Night"
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Aspiration Hill - Spawns/Drifloon - Night"
+          },
+          {
+            "name": "Burmy (Plant Cloak)",
+            "ref": "Worn Bridge - Spawns/Burmy (Plant Cloak)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 340,
+            "y": 262
+          }
+        ]
+      },
+      {
+        "name": "Deertrack Heights - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Geodude",
+            "ref": "Worn Bridge - Spawns/Geodude"
+          },
+          {
+            "name": "Stantler",
+            "chest_unopened_img": "images/items/Pokemon/Stantler.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Chimchar",
+            "chest_unopened_img": "images/items/Pokemon/Chimchar.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Monferno",
+            "chest_unopened_img": "images/items/Pokemon/Monferno.png",
+            "access_rules": [
+              "$rate4,$ProgBalls|7,Food3,Stun1",
+              "$rate4,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Starly - Day",
+            "ref": "Aspiration Hill - Spawns/Starly - Day"
+          },
+          {
+            "name": "Staravia - Day",
+            "chest_unopened_img": "images/items/Pokemon/Staravia.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|H|G|B"
+            ]
+          },
+          {
+            "name": "Shinx",
+            "ref": "Aspiration Hill - Spawns/Shinx"
+          },
+          {
+            "name": "Zubat - Night",
+            "ref": "Worn Bridge - Spawns/Zubat - Night"
+          },
+          {
+            "name": "Golbat - Night",
+            "chest_unopened_img": "images/items/Pokemon/Golbat.png",
+            "access_rules": [
+              "$rate2,$Progballs|2,Food1",
+              "$rate2,$Cakes|H|G|B"
+            ]
+          },
+          {
+            "name": "Burmy (Plant Cloak)",
+            "ref": "Worn Bridge - Spawns/Burmy (Plant Cloak)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 445,
+            "y": 302
+          }
+        ]
+      },
+      {
+        "name": "Windswept Run - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Kricketot",
+            "ref": "Deertrack Path - Spawns/Kricketot"
+          },
+          {
+            "name": "Kricketune",
+            "chest_unopened_img": "images/items/Pokemon/Kricketune.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Abra",
+            "chest_unopened_img": "images/items/Pokemon/Abra.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Buizel",
+            "ref": "Horseshoe Plains - Spawns/Buizel"
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Aspiration Hill - Spawns/Drifloon - Night"
+          },
+          {
+            "name": "Burmy (Plant Cloak)",
+            "ref": "Worn Bridge - Spawns/Burmy (Plant Cloak)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 287,
+            "y": 402
+          }
+        ]
+      },
+      {
+        "name": "Windswept Run - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Starly - Day",
+            "ref": "Aspiration Hill - Spawns/Starly - Day"
+          },
+          {
+            "name": "Staravia - Day",
+            "ref": "Deertrack Heights - Spawns/Staravia - Day"
+          },
+          {
+            "name": "Zubat - Night",
+            "ref": "Worn Bridge - Spawns/Zubat - Night"
+          },
+          {
+            "name": "Golbat - Night",
+            "ref": "Deertrack Heights - Spawns/Golbat - Night"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Worn Bridge - Spawns/Geodude"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 319,
+            "y": 402
+          }
+        ]
+      },
+      {
+        "name": "Nature's Pantry - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Pichu",
+            "ref": "Aspiration Hill - Spawns/Pichu"
+          },
+          {
+            "name": "Pikachu",
+            "chest_unopened_img": "images/items/Pokemon/Pikachu.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Paras",
+            "chest_unopened_img": "images/items/Pokemon/Paras.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Kricketot",
+            "ref": "Deertrack Path - Spawns/Kricketot"
+          },
+          {
+            "name": "Kricketune",
+            "ref": "Windswept Run - Spawns 1/Kricketune"
+          },
+          {
+            "name": "Burmy (Plant Cloak)",
+            "ref": "Worn Bridge - Spawns/Burmy (Plant Cloak)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 402,
+            "y": 464
+          }
+        ]
+      },
+      {
+        "name": "Nature's Pantry - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Starly - Day",
+            "ref": "Aspiration Hill - Spawns/Starly - Day"
+          },
+          {
+            "name": "Staravia - Day",
+            "ref": "Deertrack Heights - Spawns/Staravia - Day"
+          },
+          {
+            "name": "Staraptor",
+            "ref": "Lake Verity - Spawns/Staraptor"
+          },
+          {
+            "name": "Zubat - Night",
+            "ref": "Worn Bridge - Spawns/Zubat - Night"
+          },
+          {
+            "name": "Golbat - Night",
+            "ref": "Deertrack Heights - Spawns/Golbat - Night"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Worn Bridge - Spawns/Geodude"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 435,
+            "y": 464
+          }
+        ]
+      },
+      {
+        "name": "Sandgem Flats - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Abra",
+            "ref": "Windswept Run - Spawns 1/Abra"
+          },
+          {
+            "name": "Kadabra",
+            "chest_unopened_img": "images/items/Pokemon/Kadabra.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Mime Jr.",
+            "ref": "Horseshoe Plains - Spawns/Mime Jr."
+          },
+          {
+            "name": "Mr. Mime",
+            "chest_unopened_img": "images/items/Pokemon/Mr Mime.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Luxio",
+            "ref": "Lake Verity - Spawns/Luxio"
+          },
+          {
+            "name": "Luxray",
+            "ref": "Lake Verity - Spawns/Luxray"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 90,
+            "y": 504
+          }
+        ]
+      },
+      {
+        "name": "Sandgem Flats - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Shellos (West Sea)",
+            "chest_unopened_img": "images/items/Pokemon/ShellosWest.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Gastrodon (West Sea)",
+            "chest_unopened_img": "images/items/Pokemon/GastrodonWest.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Staravia - Day",
+            "ref": "Deertrack Heights - Spawns/Staravia - Day"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Lake Verity - Spawns/Drifblim - Night"
+          },
+          {
+            "name": "Wormadam (Plant Cloak)",
+            "ref": "Floaro Gardens - Spawns/Wormadam (Plant Cloak)"
+          },
+          {
+            "name": "Graveler",
+            "chest_unopened_img": "images/items/Pokemon/Graveler.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1,Stun1",
+              "$rate2,$Cakes|S,Stun1"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 121,
+            "y": 504
+          }
+        ]
+      },
+      {
+        "name": "Ramanas Island - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Aipom",
+            "chest_unopened_img": "images/items/Pokemon/Aipom.png",
+            "access_rules": [
+              "$rate1,Basculegion",
+              "$rate1,Braviary"
+            ]
+          },
+          {
+            "name": "Chimchar",
+            "ref": "Deertrack Heights - Spawns/Chimchar"
+          },
+          {
+            "name": "Monferno",
+            "ref": "Deertrack Heights - Spawns/Monferno"
+          },
+          {
+            "name": "Shellos (West Sea)",
+            "ref": "Sandgem Flats - Spawns 2/Shellos (West Sea)"
+          },
+          {
+            "name": "Gastrodon (West Sea)",
+            "ref": "Sandgem Flats - Spawns 2/Gastrodon (West Sea)"
+          },
+          {
+            "name": "Combee",
+            "ref": "Grueling Grove - Spawns/Combee"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 172,
+            "y": 600
+          }
+        ]
+      },
+      {
+        "name": "Ramanas Island - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Starly - Day",
+            "ref": "Aspiration Hill - Spawns/Starly - Day"
+          },
+          {
+            "name": "Staravia - Day",
+            "ref": "Deertrack Heights - Spawns/Staravia - Day"
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Aspiration Hill - Spawns/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Lake Verity - Spawns/Drifblim - Night"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Sandgem Flats - Spawns 2/Graveler"
+          },
+          {
+            "name": "Qwilfish",
+            "chest_unopened_img": "images/items/Pokemon/Qwilfish.png",
+            "access_rules": [
+              "$rate1,Basculegion"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 205,
+            "y": 600
+          }
+        ]
+      },
+      {
+        "name": "Obsidian Falls - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Machop",
+            "chest_unopened_img": "images/items/Pokemon/Machop.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Machoke",
+            "chest_unopened_img": "images/items/Pokemon/Machoke.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1,Sneasler",
+              "$rate2,$ProgBalls|2,Food1,Braviary",
+              "$rate2,$Cakes|M|H|G|B,Sneasler",
+              "$rate2,$Cakes|M|H|G|B,Braviary"
+            ]
+          },
+          {
+            "name": "Happiny",
+            "chest_unopened_img": "images/items/Pokemon/Happiny.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|H"
+            ]
+          },
+          {
+            "name": "Chansey",
+            "chest_unopened_img": "images/items/Pokemon/Chansey.png",
+            "access_rules": [
+              "$rate4,$ProgBalls|7,Food3,Stun1,Sneasler",
+              "$rate4,$ProgBalls|7,Food3,Stun1,Braviary",
+              "$rate4,$Cakes|H,Sneasler",
+              "$rate4,$Cakes|H,Braviary"
+            ]
+          },
+          {
+            "name": "Magikarp",
+            "ref": "Lake Verity - Spawns/Magikarp"
+          },
+          {
+            "name": "Gyarados",
+            "ref": "Lake Verity - Spawns/Gyarados"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 604,
+            "y": 332
+          }
+        ]
+      },
+      {
+        "name": "Obsidian Falls - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Starly - Day",
+            "ref": "Aspiration Hill - Spawns/Starly - Day"
+          },
+          {
+            "name": "Staravia - Day",
+            "ref": "Deertrack Heights - Spawns/Staravia - Day"
+          },
+          {
+            "name": "Zubat - Night",
+            "ref": "Worn Bridge - Spawns/Zubat - Night"
+          },
+          {
+            "name": "Golbat - Night",
+            "ref": "Deertrack Heights - Spawns/Golbat - Night"
+          },
+          {
+            "name": "Burmy (Plant Cloak)",
+            "ref": "Worn Bridge - Spawns/Burmy (Plant Cloak)"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Worn Bridge - Spawns/Geodude"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 633,
+            "y": 332
+          }
+        ]
+      },
+      {
+        "name": "Oreburrow Tunnel - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Machop",
+            "ref": "Obsidian Falls - Spawns 1/Machop"
+          },
+          {
+            "name": "Shinx",
+            "ref": "Aspiration Hill - Spawns/Shinx"
+          },
+          {
+            "name": "Luxio",
+            "ref": "Lake Verity - Spawns/Luxio"
+          },
+          {
+            "name": "Happiny",
+            "ref": "Obsidian Falls - Spawns 1/Happiny"
+          },
+          {
+            "name": "Combee",
+            "ref": "Grueling Grove - Spawns/Combee"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Worn Bridge - Spawns/Geodude"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Sandgem Flats - Spawns 2/Graveler"
+          },
+          {
+            "name": "Zubat - Night",
+            "ref": "Worn Bridge - Spawns/Zubat - Night"
+          },
+          {
+            "name": "Golbat - Night",
+            "ref": "Deertrack Heights - Spawns/Golbat - Night"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 635,
+            "y": 406
+          }
+        ]
+      },
+      {
+        "name": "Tidewater Dam - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Bidoof",
+            "ref": "Aspiration Hill - Spawns/Bidoof"
+          },
+          {
+            "name": "Bibarel",
+            "chest_unopened_img": "images/items/Pokemon/Bibarel.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Kricketot",
+            "ref": "Deertrack Path - Spawns/Kricketot"
+          },
+          {
+            "name": "Kricketune",
+            "ref": "Windswept Run - Spawns 1/Kricketune"
+          },
+          {
+            "name": "Starly - Day",
+            "ref": "Aspiration Hill - Spawns/Starly - Day"
+          },
+          {
+            "name": "Staravia - Day",
+            "ref": "Deertrack Heights - Spawns/Staravia - Day"
+          },
+          {
+            "name": "Zubat - Night",
+            "ref": "Worn Bridge - Spawns/Zubat - Night"
+          },
+          {
+            "name": "Golbat - Night",
+            "ref": "Deertrack Heights - Spawns/Golbat - Night"
+          },
+          {
+            "name": "Burmy (Plant Cloak)",
+            "ref": "Worn Bridge - Spawns/Burmy (Plant Cloak)"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Worn Bridge - Spawns/Geodude"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 452,
+            "y": 534
+          }
+        ]
+      },
+      {
+        "name": "The Heartwood - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Wurmple",
+            "ref": "Aspiration Hill - Spawns/Wurmple"
+          },
+          {
+            "name": "Silcoon - Day",
+            "ref": "Floaro Gardens - Spawns/Silcoon - Day"
+          },
+          {
+            "name": "Beautifly - Day",
+            "ref": "Floaro Gardens - Spawns/Beautifly - Day"
+          },
+          {
+            "name": "Cascoon - Night",
+            "ref": "Floaro Gardens - Spawns/Cascoon - Night"
+          },
+          {
+            "name": "Dustox - Night",
+            "ref": "Floaro Gardens - Spawns/Dustox - Night"
+          },
+          {
+            "name": "Psyduck",
+            "chest_unopened_img": "images/items/Pokemon/Psyduck.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Scyther",
+            "chest_unopened_img": "images/items/Pokemon/Scyther.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 505,
+            "y": 578
+          }
+        ]
+      },
+      {
+        "name": "The Heartwood - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Combee",
+            "ref": "Grueling Grove - Spawns/Combee"
+          },
+          {
+            "name": "Buneary",
+            "chest_unopened_img": "images/items/Pokemon/Buneary.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Zubat - Night",
+            "ref": "Worn Bridge - Spawns/Zubat - Night"
+          },
+          {
+            "name": "Golbat - Night",
+            "ref": "Deertrack Heights - Spawns/Golbat - Night"
+          },
+          {
+            "name": "Cherubi",
+            "chest_unopened_img": "images/items/Pokemon/Cherubi.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Cherrim",
+            "chest_unopened_img": "images/items/Pokemon/Cherrim.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|H|S"
+            ]
+          },
+          {
+            "name": "Geodude",
+            "ref": "Worn Bridge - Spawns/Geodude"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 537,
+            "y": 578
+          }
+        ]
+      },
+      {
+        "name": "Space Time Distortion - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Haunter",
+            "chest_unopened_img": "images/items/Pokemon/Haunter.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1,OFDisto",
+              "$rate2,$Cakes|M|B,OFDisto"
+            ]
+          },
+          {
+            "name": "Gengar",
+            "chest_unopened_img": "images/items/Pokemon/Gengar.png",
+            "access_rules": [
+              "$rate4,$ProgBalls|7,Food3,Stun1,OFDisto",
+              "$rate4,$Cakes|M|B,OFDisto"
+            ]
+          },
+          {
+            "name": "Onix",
+            "chest_unopened_img": "images/items/Pokemon/Onix.png",
+            "access_rules": [
+              "$rate1,OFDisto"
+            ]
+          },
+          {
+            "name": "Steelix",
+            "chest_unopened_img": "images/items/Pokemon/Steelix.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,OFDisto",
+              "$rate3,$Cakes|S,OFDisto"
+            ]
+          },
+          {
+            "name": "Lickitung",
+            "chest_unopened_img": "images/items/Pokemon/Lickitung.png",
+            "access_rules": [
+              "$rate1,OFDisto"
+            ]
+          },
+          {
+            "name": "Lickilicky",
+            "chest_unopened_img": "images/items/Pokemon/Lickilicky.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,OFDisto",
+              "$rate3,$Cakes|H|G|B,OFDisto"
+            ]
+          },
+          {
+            "name": "Ursaring",
+            "chest_unopened_img": "images/items/Pokemon/Ursaring.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,OFDisto",
+              "$rate3,$Cakes|M|G|B,OFDisto"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 224,
+            "y": 34
+          }
+        ]
+      },
+      {
+        "name": "Space Time Distortion - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Eevee",
+            "ref": "Horseshoe Plains - Spawns/Eevee"
+          },
+          {
+            "name": "Leafeon",
+            "chest_unopened_img": "images/items/Pokemon/Leafeon.png",
+            "access_rules": [
+              "$rate4,$ProgBalls|7,Food3,Stun1,OFDisto",
+              "$rate4,$Cakes|M|G|B,OFDisto"
+            ]
+          },
+          {
+            "name": "Sylveon",
+            "chest_unopened_img": "images/items/Pokemon/Sylveon.png",
+            "access_rules": [
+              "$rate4,$ProgBalls|7,Food3,Stun1,OFDisto",
+              "$rate4,$Cakes|M|G|B,OFDisto"
+            ]
+          },
+          {
+            "name": "Sneasel",
+            "chest_unopened_img": "images/items/Pokemon/SneaselJ.png",
+            "access_rules": [
+              "$rate1,OFDisto"
+            ]
+          },
+          {
+            "name": "Weavile",
+            "chest_unopened_img": "images/items/Pokemon/Weavile.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,OFDisto",
+              "$rate3,$Cakes|M|G|B,OFDisto"
+            ]
+          },
+          {
+            "name": "Toxicroak",
+            "chest_unopened_img": "images/items/Pokemon/Toxicroak.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,OFDisto",
+              "$rate3,$Cakes|M|H|G|B,OFDisto"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 272,
+            "y": 34
+          }
+        ]
+      },
+      {
+        "name": "Alpha 1",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Alakazam",
+            "chest_unopened_img": "images/items/Pokemon/Alakazam.png",
+            "access_rules": [
+              "$rate4A,$ProgBalls|7,Food3,Stun1",
+              "$rate4A,$Cakes|M|H|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 70,
+            "y": 532,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 2",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Bibarel",
+            "chest_unopened_img": "images/items/Pokemon/Bibarel.png",
+            "access_rules": [
+              "$rate2A,$ProgBalls|2,Food1",
+              "$rate2A,$Cakes|M|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 466,
+            "y": 572,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 3",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Blissey",
+            "chest_unopened_img": "images/items/Pokemon/Blissey.png",
+            "access_rules": [
+              "$rate5A,$Cakes|H,Sneasler",
+              "$rate5A,$Cakes|H,Braviary"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 684,
+            "y": 302,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 4",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Floatzel",
+            "chest_unopened_img": "images/items/Pokemon/Floatzel.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2",
+              "$rate3A,$Cakes|M|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 486,
+            "y": 196,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 5",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Golbat - Night",
+            "chest_unopened_img": "images/items/Pokemon/Golbat.png",
+            "access_rules": [
+              "$rate2A,$ProgBalls|2,Food1",
+              "$rate2A,$Cakes|H|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 676,
+            "y": 468,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 6",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Graveler",
+            "chest_unopened_img": "images/items/Pokemon/Graveler.png",
+            "access_rules": [
+              "$rate2A,$ProgBalls|2,Food1",
+              "$rate2A,$Cakes|S"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 684,
+            "y": 220,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 7",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Gyarados",
+            "chest_unopened_img": "images/items/Pokemon/Gyarados.png",
+            "access_rules": [
+              "$rate5A,$Cakes|G|B,Basculegion"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 46,
+            "y": 308,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 8",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Heracross",
+            "chest_unopened_img": "images/items/Pokemon/Heracross.png",
+            "access_rules": [
+              "$rate4A,$ProgBalls|7,Food3,Stun1",
+              "$rate4A,$Cakes|M|H|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 640,
+            "y": 90,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 9",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Infernape",
+            "chest_unopened_img": "images/items/Pokemon/Infernape.png",
+            "access_rules": [
+              "$rate5A,$Cakes|M|H|G|B,Basculegion",
+              "$rate5A,$Cakes|M|H|G|B,Braviary"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 224,
+            "y": 604,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 10",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Kricketune",
+            "chest_unopened_img": "images/items/Pokemon/Kricketune.png",
+            "access_rules": [
+              "$rate2A,$ProgBalls|2,Food1",
+              "$rate2A,$Cakes|M|H|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 388,
+            "y": 540,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 11",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Lopunny",
+            "chest_unopened_img": "images/items/Pokemon/Lopunny.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2",
+              "$rate3A,$Cakes|M|H|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 280,
+            "y": 696,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 12",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Luxio",
+            "chest_unopened_img": "images/items/Pokemon/Luxio.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2",
+              "$rate3A,$Cakes|M|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 128,
+            "y": 158,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 13",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Magikarp",
+            "chest_unopened_img": "images/items/Pokemon/Magikarp.png",
+            "access_rules": [
+              "$rate1A,Basculegion"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 624,
+            "y": 448,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 14",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Parasect",
+            "chest_unopened_img": "images/items/Pokemon/Parasect.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2",
+              "$rate3A,$Cakes|M|H|G|B|S"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 490,
+            "y": 384,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 15",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Rapidash",
+            "chest_unopened_img": "images/items/Pokemon/Rapidash.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2",
+              "$rate3A,$Cakes|M|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 460,
+            "y": 54,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 16",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Scyther",
+            "chest_unopened_img": "images/items/Pokemon/Scyther.png",
+            "access_rules": [
+              "$rate2A,$ProgBalls|2,Food1",
+              "$rate2A,$Cakes|M|H|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 618,
+            "y": 678,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 17",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Snorlax",
+            "chest_unopened_img": "images/items/Pokemon/Snorlax.png",
+            "access_rules": [
+              "$rate5A,$Cakes|H|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 234,
+            "y": 344,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 18",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Stantler",
+            "chest_unopened_img": "images/items/Pokemon/Stantler.png",
+            "access_rules": [
+              "$rate1A"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 494,
+            "y": 304,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 19",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Staravia",
+            "chest_unopened_img": "images/items/Pokemon/Staravia.png",
+            "access_rules": [
+              "$rate2A,$ProgBalls|2,Food1",
+              "$rate2A,$CAkes|H|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "OFMain",
+            "x": 344,
+            "y": 430,
+            "shape": "trapezoid"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1985 @@
+[
+  {
+    "name": "Cobalt Coastlands",
+    "access_rules": ["CCAcc"],
+    "children": [
+      {
+        "name": "Islespy Shore - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Octillery",
+            "chest_unopened_img": "images/items/Pokemon/Octillery.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,Stun1",
+              "$rate3,$Cakes|G|B,Stun1",
+              "$rate3,$ProgBalls|4,Food2,Basculegion",
+              "$rate3,$Cakes|G|B,Basculegion",
+              "$rate3,$ProgBalls|4,Food2,Sneasler",
+              "$rate3,$Cakes|G|B,Sneasler",
+              "$rate3,$ProgBalls|4,Food2,Braviary",
+              "$rate3,$Cakes|G|B,Braviary"
+            ]
+          },
+          {
+            "name": "Sealeo",
+            "chest_unopened_img": "images/items/Pokemon/Sealeo.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Walrein",
+            "chest_unopened_img": "images/items/Pokemon/Walrein.png",
+            "access_rules": [
+              "$rate5,$Cakes|M|G|B,Stun2",
+              "$rate5,$Cakes|M|G|B,Basculegion",
+              "$rate5,$Cakes|M|G|B,Sneasler",
+              "$rate5,$Cakes|M|G|B,Braviary"
+            ]
+          },
+          {
+            "name": "Tentacool",
+            "chest_unopened_img": "images/items/Pokemon/Tentacool.png",
+            "access_rules": [
+              "$rate1,Basculegion"
+            ]
+          },
+          {
+            "name": "Tentacruel",
+            "chest_unopened_img": "images/items/Pokemon/Tentacruel.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,Basculegion",
+              "$rate3,$Cakes|G|B,Basculegion"
+            ]
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "chest_unopened_img": "images/items/Pokemon/BurmyTrash.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "chest_unopened_img": "images/items/Pokemon/WormadamTrash.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|H|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Islespy Shore - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Murkrow - Night",
+            "chest_unopened_img": "images/items/Pokemon/Murkrow.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Geodude",
+            "chest_unopened_img": "images/items/Pokemon/Geodude.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Graveler",
+            "chest_unopened_img": "images/items/Pokemon/Graveler.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|S"
+            ]
+          },
+          {
+            "name": "Qwilfish",
+            "chest_unopened_img": "images/items/Pokemon/Qwilfish.png",
+            "access_rules": [
+              "$rate1,Basculegion"
+            ]
+          },
+          {
+            "name": "Drifloon - Night",
+            "chest_unopened_img": "images/items/Pokemon/Drifloon.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Drifblim - Night",
+            "chest_unopened_img": "images/items/Pokemon/Drifblim.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|B"
+            ]
+          },
+          {
+            "name": "Basculin",
+            "chest_unopened_img": "images/items/Pokemon/Basculin.png",
+            "access_rules": [
+              "$rate1,Basculegion"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 239,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Spring Path - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Golduck",
+            "chest_unopened_img": "images/items/Pokemon/Golduck.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Piplup",
+            "chest_unopened_img": "images/items/Pokemon/Piplup.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1,Basculegion",
+              "$rate2,$Cakes|M|G|B,Basculegion",
+              "$rate2,$ProgBalls|2,Food1,Sneasler",
+              "$rate2,$Cakes|M|G|B,Sneasler",
+              "$rate2,$ProgBalls|2,Food1,Braviary",
+              "$rate2,$Cakes|M|G|B,Braviary"
+            ]
+          },
+          {
+            "name": "Prinplup",
+            "chest_unopened_img": "images/items/Pokemon/Prinplup.png",
+            "access_rules": [
+              "$rate4,$ProgBalls|7,Food3,Stun1,Basculegion",
+              "$rate4,$Cakes|M|G|B,Basculegion",
+              "$rate4,$ProgBalls|7,Food3,Stun1,Sneasler",
+              "$rate4,$Cakes|M|G|B,Sneasler",
+              "$rate4,$ProgBalls|7,Food3,Stun1,Braviary",
+              "$rate4,$Cakes|M|G|B,Braviary"
+            ]
+          },
+          {
+            "name": "Bibarel",
+            "chest_unopened_img": "images/items/Pokemon/Bibarel.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1,CCAcc,Basculegion",
+              "$rate2,$Cakes|M|G|B,CCAcc,Basculegion",
+              "$rate2,$ProgBalls|2,Food1,CCAcc,Sneasler",
+              "$rate2,$Cakes|M|G|B,CCAcc,Sneasler",
+              "$rate2,$ProgBalls|2,Food1,CCAcc,Braviary",
+              "$rate2,$Cakes|M|G|B,CCAcc,Braviary"
+            ]
+          },
+          {
+            "name": "Toxicroak",
+            "chest_unopened_img": "images/items/Pokemon/Toxicroak.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,Sneasler",
+              "$rate3,$Cakes|M|H|G|B,Sneasler",
+              "$rate3,$ProgBalls|4,Food2,Basculegion",
+              "$rate3,$Cakes|M|H|G|B,Basculegion",
+              "$rate3,$ProgBalls|4,Food2,Braviary",
+              "$rate3,$Cakes|M|H|G|B,Braviary"
+            ]
+          },
+          {
+            "name": "Mothim",
+            "chest_unopened_img": "images/items/Pokemon/Mothim.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Staraptor - Day",
+            "chest_unopened_img": "images/items/Pokemon/Staraptor.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|7,Food3,Stun1",
+              "$rate2,$Cakes|H|G|B"
+            ]
+          },
+          {
+            "name": "Murkrow - Night",
+            "ref": "Islespy Shore - Spawns 2/Murkrow - Night"
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Islespy Shore - Spawns 2/Graveler"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 93,
+            "y": 179
+          }
+        ]
+      },
+      {
+        "name": "Firespit Island - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Graveler",
+            "ref": "Islespy Shore - Spawns 2/Graveler"
+          },
+          {
+            "name": "Magby",
+            "chest_unopened_img": "images/items/Pokemon/Magby.png",
+            "access_rules": [
+              "$rate1,Braviary",
+              "$rate1,Basculegion",
+              "$rate1,CCMAWarp"
+            ]
+          },
+          {
+            "name": "Magmar",
+            "chest_unopened_img": "images/items/Pokemon/Magmar.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,Braviary",
+              "$rate3,$ProgBalls|4,Food2,Basculegion",
+              "$rate3,$ProgBalls|4,Food2,CCMAWarp",
+              "$rate3,$Cakes|M|H|G|B,Braviary",
+              "$rate3,$Cakes|M|H|G|B,Basculegion",
+              "$rate3,$Cakes|M|H|G|B,CCMAWarp"
+            ]
+          },
+          {
+            "name": "Mothim",
+            "ref": "Islespy Shore - Spawns 2/Mothim"
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          },
+          {
+            "name": "Qwilfish",
+            "ref": "Islespy Shore - Spawns 2/Qwilfish"
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifblim - Night"
+          },
+          {
+            "name": "Basculin",
+            "ref": "Islespy Shore - Spawns 2/Basculin"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 644,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "name": "Seagrass Haven - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Shellos (East Sea)",
+            "chest_unopened_img": "images/items/Pokemon/ShellosEast.png",
+            "access_rules": [
+              "$rate1,Basculegion",
+              "$rate1,Braviary"
+            ]
+          },
+          {
+            "name": "Gastrodon (East Sea)",
+            "chest_unopened_img": "images/items/Pokemon/GastrodonEast.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,Basculegion",
+              "$rate3,$ProgBalls|4,Food2,Braviary",
+              "$rate3,$Cakes|M|G|B,Basculegion",
+              "$rate3,$Cakes|M|G|B,Braviary"
+            ]
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          },
+          {
+            "name": "Qwilfish",
+            "ref": "Islespy Shore - Spawns 2/Qwilfish"
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifblim - Night"
+          },
+          {
+            "name": "Tentacool",
+            "ref": "Islespy Shore - Spawns 1/Tentacool"
+          },
+          {
+            "name": "Tentacruel",
+            "ref": "Islespy Shore - Spawns 1/Tentacruel"
+          },
+          {
+            "name": "Finneon",
+            "chest_unopened_img": "images/items/Pokemon/Finneon.png",
+            "access_rules": [
+              "$rate1,Basculegion"
+            ]
+          },
+          {
+            "name": "Lumineon",
+            "chest_unopened_img": "images/items/Pokemon/Lumineon.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,Basculegion",
+              "$rate3,$Cakes|G|B,Basculegion"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 516,
+            "y": 180
+          }
+        ]
+      },
+      {
+        "name": "Windbreak Stand - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Pikachu",
+            "chest_unopened_img": "images/items/Pokemon/Pikachu.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Paras",
+            "chest_unopened_img": "images/items/Pokemon/Paras.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Parasect",
+            "chest_unopened_img": "images/items/Pokemon/Parasect.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|H|G|B|S"
+            ]
+          },
+          {
+            "name": "Growlithe",
+            "chest_unopened_img": "images/items/Pokemon/Growlithe.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Stantler",
+            "chest_unopened_img": "images/items/Pokemon/Stantler.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Murkrow - Night",
+            "ref": "Islespy Shore - Spawns 2/Murkrow - Night"
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Islespy Shore - Spawns 2/Geodude"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Islespy Shore - Spawns 2/Graveler"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 125,
+            "y": 276
+          }
+        ]
+      },
+      {
+        "name": "Veilstone Cape - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Vulpix",
+            "chest_unopened_img": "images/items/Pokemon/VulpixK.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Growlithe",
+            "ref": "Windbreak Stand - Spawns/Growlithe"
+          },
+          {
+            "name": "Glameow",
+            "chest_unopened_img": "images/items/Pokemon/Glameow.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Murkrow - Night",
+            "ref": "Islespy Shore - Spawns 2/Murkrow - Night"
+          },
+          {
+            "name": "Beautifly - Day",
+            "chest_unopened_img": "images/items/Pokemon/Beautifly.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Dustox - Night",
+            "chest_unopened_img": "images/items/Pokemon/Dustox.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Mothim",
+            "ref": "Spring Path - Spawns/Mothim"
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Islespy Shore - Spawns 2/Geodude"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Islespy Shore - Spawns 2/Graveler"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 439,
+            "y": 254
+          }
+        ]
+      },
+      {
+        "name": "Lunker's Lair - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Tentacool",
+            "ref": "Islespy Shore - Spawns 1/Tentacool"
+          },
+          {
+            "name": "Tentacruel",
+            "ref": "Islespy Shore - Spawns 1/Tentacruel"
+          },
+          {
+            "name": "Qwilfish",
+            "ref": "Islespy Shore - Spawns 2/Qwilfish"
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifblim - Night"
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 653,
+            "y": 296
+          }
+        ]
+      },
+      {
+        "name": "Castaway Shore - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Machop",
+            "chest_unopened_img": "images/items/Pokemon/Machop.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Machoke",
+            "chest_unopened_img": "images/items/Pokemon/Machoke.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Murkrow - Night",
+            "ref": "Islespy Shore - Spawns 2/Murkrow - Night"
+          },
+          {
+            "name": "Skorupi",
+            "chest_unopened_img": "images/items/Pokemon/Skorupi.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Starly - Day",
+            "chest_unopened_img": "images/items/Pokemon/Starly.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Staravia - Day",
+            "chest_unopened_img": "images/items/Pokemon/Staravia.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|H|G|B"
+            ]
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifblim - Night"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 328,
+            "y": 316
+          }
+        ]
+      },
+      {
+        "name": "Castaway Shore - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Staraptor",
+            "ref": "Spring Path - Spawns/Staraptor - Day"
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Islespy Shore - Spawns 2/Geodude"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Islespy Shore - Spawns 2/Graveler"
+          },
+          {
+            "name": "Remoraid",
+            "chest_unopened_img": "images/items/Pokemon/Remoraid.png",
+            "access_rules": [
+              "$rate1,Basculegion"
+            ]
+          },
+          {
+            "name": "Mantyke",
+            "chest_unopened_img": "images/items/Pokemon/Mantyke.png",
+            "access_rules": [
+              "$rate1,Basculegion"
+            ]
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifblim - Night"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 362,
+            "y": 316
+          }
+        ]
+      },
+      {
+        "name": "Ginkgo Landing - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Machop",
+            "ref": "Castaway Shore - Spawns 1/Machop"
+          },
+          {
+            "name": "Machoke",
+            "ref": "Castaway Shore - Spawns 1/Machoke"
+          },
+          {
+            "name": "Spheal",
+            "chest_unopened_img": "images/items/Pokemon/Spheal.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Buizel",
+            "chest_unopened_img": "images/items/Pokemon/Buizel.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Floatzel",
+            "chest_unopened_img": "images/items/Pokemon/Floatzel.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,CCAcc",
+              "$rate3,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Murkrow - Night",
+            "ref": "Islespy Shore - Spawns 2/Murkrow - Night"
+          },
+          {
+            "name": "Skorupi",
+            "ref": "Castaway Shore - Spawns 1/Skorupi"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 142,
+            "y": 470
+          }
+        ]
+      },
+      {
+        "name": "Ginkgo Landing - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Islespy Shore - Spawns 2/Geodude"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Islespy Shore - Spawns 2/Graveler"
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifblim - Night"
+          },
+          {
+            "name": "Mantyke",
+            "ref": "Castaway Shore - Spawns 2/Mantyke"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 175,
+            "y": 470
+          }
+        ]
+      },
+      {
+        "name": "Crossing Slope - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Tangela",
+            "chest_unopened_img": "images/items/Pokemon/Tangela.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Eevee",
+            "chest_unopened_img": "images/items/Pokemon/Eevee.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Glameow",
+            "ref": "Veilstone Cape - Spawns/Glameow"
+          },
+          {
+            "name": "Purugly",
+            "chest_unopened_img": "images/items/Pokemon/Purugly.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|4,Food1",
+              "$rate2,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Murkrow - Night",
+            "ref": "Islespy Shore - Spawns 2/Murkrow - Night"
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 37,
+            "y": 520
+          }
+        ]
+      },
+      {
+        "name": "Crossing Slope - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Starly - Day",
+            "ref": "Castaway Shore - Spawns 1/Starly - Day"
+          },
+          {
+            "name": "Staravia - Day",
+            "ref": "Castaway Shore - Spawns 1/Staravia - Day"
+          },
+          {
+            "name": "Mothim",
+            "ref": "Spring Path - Spawns/Mothim"
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifblim - Night"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Islespy Shore - Spawns 2/Geodude"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Islespy Shore - Spawns 2/Graveler"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 68,
+            "y": 520
+          }
+        ]
+      },
+      {
+        "name": "Aipom Hill - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Aipom",
+            "chest_unopened_img": "images/items/Pokemon/Aipom.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Ambipom",
+            "chest_unopened_img": "images/items/Pokemon/Ambipom.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,CCAcc",
+              "$rate3,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Combee",
+            "chest_unopened_img": "images/items/Pokemon/Combee.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Buizel",
+            "ref": "Ginkgo Landing - Spawns 1/Buizel"
+          },
+          {
+            "name": "Floatzel",
+            "ref": "Ginkgo Landing - Spawns 1/Floatzel"
+          },
+          {
+            "name": "Mothim",
+            "ref": "Spring Path - Spawns/Mothim"
+          },
+          {
+            "name": "Murkrow - Night",
+            "ref": "Islespy Shore - Spawns 2/Murkrow - Night"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 161,
+            "y": 600
+          }
+        ]
+      },
+      {
+        "name": "Aipom Hill - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Islespy Shore - Spawns 2/Geodude"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Islespy Shore - Spawns 2/Graveler"
+          },
+          {
+            "name": "Mantyke",
+            "ref": "Castaway Shore - Spawns 2/Mantyke"
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifblim - Night"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 183,
+            "y": 600
+          }
+        ]
+      },
+      {
+        "name": "Tranquility Cove - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Togepi",
+            "chest_unopened_img": "images/items/Pokemon/Togepi.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1,CCAcc",
+              "$rate2,$Cakes|H|G|B"
+            ]
+          },
+          {
+            "name": "Togetic",
+            "chest_unopened_img": "images/items/Pokemon/Togetic.png",
+            "access_rules": [
+              "$rate4,$ProgBalls|7,Food3,Stun1,Basculegion",
+              "$rate4,$ProgBalls|7,Food3,Stun1,Braviary",
+              "$rate4,$Cakes|H|G|B,Basculegion",
+              "$rate4,$Cakes|H|G|B,Braviary"
+            ]
+          },
+          {
+            "name": "Starly - Day",
+            "ref": "Castaway Shore - Spawns 1/Starly - Day"
+          },
+          {
+            "name": "Staravia - Day",
+            "ref": "Castaway Shore - Spawns 1/Staravia - Day"
+          },
+          {
+            "name": "Staraptor - Day",
+            "ref": "Spring Path - Spawns/Staraptor - Day"
+          },
+          {
+            "name": "Shellos (East Sea)",
+            "ref": "Seagrass Haven - Spawns/Shellos (East Sea)"
+          },
+          {
+            "name": "Qwilfish",
+            "ref": "Islespy Shore - Spawns 2/Qwilfish"
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifblim - Night"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 421,
+            "y": 448
+          }
+        ]
+      },
+      {
+        "name": "Tranquility Cove - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Remoraid",
+            "ref": "Castaway Shore - Spawns 2/Remoraid"
+          },
+          {
+            "name": "Mantyke",
+            "ref": "Castaway Shore - Spawns 2/Mantyke"
+          },
+          {
+            "name": "Mantine",
+            "chest_unopened_img": "images/items/Pokemon/Mantine.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,Basculegion",
+              "$rate3,$Cakes|G|B,Basculegion"
+            ]
+          },
+          {
+            "name": "Basculin",
+            "ref": "Islespy Shore - Spawns 2/Basculin"
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Islespy Shore - Spawns 2/Geodude"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Islespy Shore - Spawns 2/Graveler"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 456,
+            "y": 448
+          }
+        ]
+      },
+      {
+        "name": "Sand's Reach - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Starly - Day",
+            "ref": "Castaway Shore - Spawns 1/Starly - Day"
+          },
+          {
+            "name": "Staravia - Day",
+            "ref": "Castaway Shore - Spawns 1/Staravia - Day"
+          },
+          {
+            "name": "Qwilfish",
+            "ref": "Islespy Shore - Spawns 2/Qwilfish"
+          },
+          {
+            "name": "Remoraid",
+            "ref": "Castaway Shore - Spawns 2/Remoraid"
+          },
+          {
+            "name": "Gyarados",
+            "chest_unopened_img": "images/items/Pokemon/Gyarados.png",
+            "access_rules": [
+              "$rate5,$Cakes|G|B,Basculegion"
+            ]
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifblim - Night"
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Islespy Shore - Spawns 2/Geodude"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Islespy Shore - Spawns 2/Graveler"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 594,
+            "y": 528
+          }
+        ]
+      },
+      {
+        "name": "Tombolo Walk - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Happiny",
+            "chest_unopened_img": "images/items/Pokemon/Happiny.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|H"
+            ]
+          },
+          {
+            "name": "Chansey",
+            "chest_unopened_img": "images/items/Pokemon/Chansey.png",
+            "access_rules": [
+              "$rate4,$ProgBalls|7,Food3,Stun1",
+              "$rate4,$Cakes|H"
+            ]
+          },
+          {
+            "name": "Qwilfish",
+            "ref": "Islespy Shore - Spawns 2/Qwilfish"
+          },
+          {
+            "name": "Remoraid",
+            "ref": "Castaway Shore - Spawns 2/Remoraid"
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifblim - Night"
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Islespy Shore - Spawns 2/Graveler"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 694,
+            "y": 674
+          }
+        ]
+      },
+      {
+        "name": "Deadwood Haunt - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Duskull",
+            "chest_unopened_img": "images/items/Pokemon/Duskull.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Dusclops",
+            "chest_unopened_img": "images/items/Pokemon/Dusclops.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|B"
+            ]
+          },
+          {
+            "name": "Starly - Day",
+            "ref": "Castaway Shore - Spawns 1/Starly - Day"
+          },
+          {
+            "name": "Staravia - Day",
+            "ref": "Castaway Shore - Spawns 1/Staravia - Day"
+          },
+          {
+            "name": "Staraptor - Day",
+            "ref": "Spring Path - Spawns/Staraptor - Day"
+          },
+          {
+            "name": "Chatot",
+            "chest_unopened_img": "images/items/Pokemon/Chatot.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,CCAcc",
+              "$rate3,$Cakes|H|G|B,CCAcc"
+            ]
+          },
+          {
+            "name": "Remoraid",
+            "ref": "Castaway Shore - Spawns 2/Remoraid"
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifblim - Night"
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Islespy Shore - Spawns 2/Geodude"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Islespy Shore - Spawns 2/Graveler"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 490,
+            "y": 620
+          }
+        ]
+      },
+      {
+        "name": "Bather's Lagoon - Spawns 1",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Psyduck",
+            "chest_unopened_img": "images/items/Pokemon/Psyduck.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Golduck",
+            "chest_unopened_img": "images/items/Pokemon/Golduck.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|G|B"
+            ]
+          },
+          {
+            "name": "Starly - Day",
+            "ref": "Castaway Shore - Spawns 1/Starly - Day"
+          },
+          {
+            "name": "Staravia - Day",
+            "ref": "Castaway Shore - Spawns 1/Staravia - Day"
+          },
+          {
+            "name": "Buizel",
+            "ref": "Ginkgo Landing - Spawns 1/Buizel"
+          },
+          {
+            "name": "Floatzel",
+            "ref": "Ginkgo Landing - Spawns 1/Floatzel"
+          },
+          {
+            "name": "Murkrow - Night",
+            "ref": "Islespy Shore - Spawns 2/Murkrow - Night"
+          },
+          {
+            "name": "Honchkrow",
+            "chest_unopened_img": "images/items/Pokemon/Honchkrow.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,Featherball1",
+              "$rate3,$Cakes|H|G|B,Featherball1"
+            ]
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifblim - Night"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 329,
+            "y": 664
+          }
+        ]
+      },
+      {
+        "name": "Bather's Lagoon - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Togepi",
+            "ref": "Tranquility Cove - Spawns 1/Togepi"
+          },
+          {
+            "name": "Beautifly - Day",
+            "ref": "Veilstone Cape - Spawns/Beautifly - Day"
+          },
+          {
+            "name": "Dustox - Night",
+            "ref": "Veilstone Cape - Spawns/Dustox - Night"
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          },
+          {
+            "name": "Geodude",
+            "ref": "Islespy Shore - Spawns 2/Geodude"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Islespy Shore - Spawns 2/Graveler"
+          },
+          {
+            "name": "Qwilfish",
+            "ref": "Islespy Shore - Spawns 2/Qwilfish"
+          },
+          {
+            "name": "Remoraid",
+            "ref": "Castaway Shore - Spawns 2/Remoraid"
+          },
+          {
+            "name": "Mantyke",
+            "ref": "Castaway Shore - Spawns 2/Mantyke"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 363,
+            "y": 664
+          }
+        ]
+      },
+      {
+        "name": "Hideaway Bay - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Happiny",
+            "ref": "Tombolo Walk - Spawns/Happiny"
+          },
+          {
+            "name": "Chansey",
+            "ref": "Tombolo Walk - Spawns/Chansey"
+          },
+          {
+            "name": "Spheal",
+            "ref": "Ginkgo Landing - Spawns 1/Spheal"
+          },
+          {
+            "name": "Sealeo",
+            "ref": "Islespy Shore - Spawns 1/Sealeo"
+          },
+          {
+            "name": "Aipom",
+            "ref": "Aipom Hill - Spawns 1/Aipom"
+          },
+          {
+            "name": "Murkrow - Night",
+            "ref": "Islespy Shore - Spawns 2/Murkrow - Night"
+          },
+          {
+            "name": "Qwilfish",
+            "ref": "Islespy Shore - Spawns 2/Qwilfish"
+          },
+          {
+            "name": "Remoraid",
+            "ref": "Castaway Shore - Spawns 2/Remoraid"
+          },
+          {
+            "name": "Burmy (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Burmy (Trash Cloak)"
+          },
+          {
+            "name": "Wormadam (Trash Cloak)",
+            "ref": "Islespy Shore - Spawns 1/Wormadam (Trash Cloak)"
+          },
+          {
+            "name": "Graveler",
+            "ref": "Islespy Shore - Spawns 2/Graveler"
+          },
+          {
+            "name": "Drifloon - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifloon - Night"
+          },
+          {
+            "name": "Drifblim - Night",
+            "ref": "Islespy Shore - Spawns 2/Drifblim - Night"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 339,
+            "y": 712
+          }
+        ]
+      },
+      {
+        "name": "Space-Time Distortion - Spawns",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Eevee",
+            "ref": "Crossing Slope - Spawns 1/Eevee"
+          },
+          {
+            "name": "Vaporeon",
+            "chest_unopened_img": "images/items/Pokemon/Vaporeon.png",
+            "access_rules": [
+              "$rate4,$ProgBalls|7,Food3,Stun1,CCDisto",
+              "$rate4,$Cakes|M|G|B,CCDisto"
+            ]
+          },
+          {
+            "name": "Flareon",
+            "chest_unopened_img": "images/items/Pokemon/Flareon.png",
+            "access_rules": [
+              "$rate4,$ProgBalls|7,Food3,Stun1,CCDisto",
+              "$rate4,$Cakes|M|G|B,CCDisto"
+            ]
+          },
+          {
+            "name": "Kadabra",
+            "chest_unopened_img": "images/items/Pokemon/Kadabra.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1,CCDisto",
+              "$rate2,$Cakes|M|H|G|B,CCDisto"
+            ]
+          },
+          {
+            "name": "Alakazam",
+            "chest_unopened_img": "images/items/Pokemon/Alakazam.png",
+            "access_rules": [
+              "$rate4,$ProgBalls|7,Food3,Stun1,CCDisto",
+              "$rate4,$Cakes|M|H|G|B,CCDisto"
+            ]
+          },
+          {
+            "name": "Rhydon",
+            "chest_unopened_img": "images/items/Pokemon/Rhydon.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,CCDisto",
+              "$rate3,$Cakes|M|H|G|B,CCDisto"
+            ]
+          },
+          {
+            "name": "Rhyperior",
+            "chest_unopened_img": "images/items/Pokemon/Rhyperior.png",
+            "access_rules": [
+              "$rate5,$Cakes|M|H|G|B,CCDisto"
+            ]
+          },
+          {
+            "name": "Mr. Mime",
+            "chest_unopened_img": "images/items/Pokemon/MrMime.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,CCDisto",
+              "$rate3,$Cakes|M|H|G|B,CCDisto"
+            ]
+          },
+          {
+            "name": "Carnivine",
+            "chest_unopened_img": "images/items/Pokemon/Carnivine.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1,CCDisto",
+              "$rate2,$Cakes|M|S,CCDisto"
+            ]
+          },
+          {
+            "name": "Skuntank",
+            "chest_unopened_img": "images/items/Pokemon/Skuntank.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1,CCDisto",
+              "$rate2,$Cakes|M|G|B,CCDisto"
+            ]
+          },
+          {
+            "name": "Magnemite",
+            "chest_unopened_img": "images/items/Pokemon/Magnemite.png",
+            "access_rules": [
+              "$rate1,CCDisto"
+            ]
+          },
+          {
+            "name": "Magneton",
+            "chest_unopened_img": "images/items/Pokemon/Magneton.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,CCDisto",
+              "$rate3,$Cakes|S,CCDisto"
+            ]
+          },
+          {
+            "name": "Magnezone",
+            "chest_unopened_img": "images/items/Pokemon/Magnezone.png",
+            "access_rules": [
+              "$rate5,$Cakes|S,CCDisto"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 493,
+            "y": 44
+          }
+        ]
+      },
+      {
+        "name": "Alpha 1",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Ambipom",
+            "chest_unopened_img": "images/items/Pokemon/Ambipom.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2",
+              "$rate3A,$Cakes|M|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 292,
+            "y": 698,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 2",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Chansey",
+            "chest_unopened_img": "images/items/Pokemon/Chansey.png",
+            "access_rules": [
+              "$rate4A,$ProgBalls|7,Food3,Stun1",
+              "$rate4A,$Cakes|H"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 713,
+            "y": 679,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 3",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Drapion",
+            "chest_unopened_img": "images/items/Pokemon/Drapion.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2",
+              "$rate3A,$Cakes|M|H|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 125,
+            "y": 400,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 4",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Dusknoir",
+            "chest_unopened_img": "images/items/Pokemon/Dusknoir.png",
+            "access_rules": [
+              "$rate5A,$Cakes|M|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 555,
+            "y": 632,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 5",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Empoleon",
+            "chest_unopened_img": "images/items/Pokemon/Empoleon.png",
+            "access_rules": [
+              "$rate5A,$Cakes|M|G|B,Basculegion",
+              "$rate5A,$Cakes|M|G|B,Braviary",
+              "$rate5A,$Cakes|M|G|B,Sneasler"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 230,
+            "y": 134,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 6",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Gastrodon",
+            "chest_unopened_img": "images/items/Pokemon/GastrodonEast.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2,Basculegion",
+              "$rate3A,$ProgBalls|4,Food2,Braviary",
+              "$rate3A,$Cakes|M|G|B,Basculegion",
+              "$rate3A,$Cakes|M|G|B,Braviary"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 444,
+            "y": 112,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 7",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Golduck",
+            "chest_unopened_img": "images/items/Pokemon/Golduck.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2",
+              "$rate3A,$Cakes|M|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 403,
+            "y": 663,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 8",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Gyarados",
+            "chest_unopened_img": "images/items/Pokemon/Gyarados.png",
+            "access_rules": [
+              "$rate5A,$Cakes|G|B,Basculegion"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 705,
+            "y": 392,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 9",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Lumineon",
+            "chest_unopened_img": "images/items/Pokemon/Lumineon.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2,Basculegion",
+              "$rate3A,$Cakes|G|B,Basculegion"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 472,
+            "y": 219,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 10",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Machoke",
+            "chest_unopened_img": "images/items/Pokemon/Machoke.png",
+            "access_rules": [
+              "$rate2A,$ProgBalls|2,Food1",
+              "$rate2A,$Cakes|M|H|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 195,
+            "y": 355,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 11",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Mantine",
+            "chest_unopened_img": "images/items/Pokemon/Mantine.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2,Basculegion",
+              "$rate3A,$Cakes|G|B,Basculegion"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 446,
+            "y": 418,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 12",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Mothim",
+            "chest_unopened_img": "images/items/Pokemon/Mothim.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2,Basculegion",
+              "$rate3A,$ProgBalls|4,Food2,Braviary",
+              "$rate3A,$ProgBalls|4,Food2,Sneasler",
+              "$rate3A,$Cakes|M|H|G|B,Basculegion",
+              "$rate3A,$Cakes|M|H|G|B,Braviary",
+              "$rate3A,$Cakes|M|H|G|B,Sneasler"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 78,
+            "y": 214,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 13",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Ninetales",
+            "chest_unopened_img": "images/items/Pokemon/Ninetales.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2,Braviary",
+              "$rate3A,$ProgBalls|4,Food2,Basculegion,Sneasler",
+              "$rate3A,$ProgBalls|9,Food2,Basculegion",
+              "$rate3A,$ProgBalls|4,Food2,CCMAWarp,Sneasler",
+              "$rate3A,$ProgBalls|9,Food2,CCMAWarp",
+              "$rate3A,$Cakes|M|G|B,Braviary",
+              "$rate3A,$Cakes|M|G|B,Basculegion,Sneasler",
+              "$rate3A,$ProgBalls|9,$Cakes|M|G|B,Food2,Basculegion",
+              "$rate3A,$Cakes|M|G|B,CCMAWarp,Sneasler",
+              "$rate3A,$ProgBalls|9,$Cakes|M|G|B,Food2,CCMAWarp"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 615,
+            "y": 89,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 14",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Octillery",
+            "chest_unopened_img": "images/items/Pokemon/Octillery.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2",
+              "$rate3A,$Cakes|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 368,
+            "y": 305,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 15",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Purugly",
+            "chest_unopened_img": "images/items/Pokemon/Purugly.png",
+            "access_rules": [
+              "$rate2A,$ProgBalls|2,Food1",
+              "$rate2A,$Cakes|M|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 469,
+            "y": 257,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 16",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Tentacruel",
+            "chest_unopened_img": "images/items/Pokemon/Tentacruel.png",
+            "access_rules": [
+              "$rate3A,$ProgBalls|4,Food2,Basculegion",
+              "$rate3A,$Cakes|G|B,Basculegion"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 694,
+            "y": 249,
+            "shape": "trapezoid"
+          }
+        ]
+      },
+      {
+        "name": "Alpha 17",
+        "chest_unopened_img": "images/items/Alpha.png",
+        "chest_opened_img": "images/items/AlphaCaught.png",
+        "sections": [
+          {
+            "name": "Alpha Walrein",
+            "chest_unopened_img": "images/items/Pokemon/Walrein.png",
+            "access_rules": [
+              "$rate5A,$Cakes|M|G|B"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CCMain",
+            "x": 156,
+            "y": 518,
+            "shape": "trapezoid"
+          }
+        ]
+      }
+    ]
+  }
+]

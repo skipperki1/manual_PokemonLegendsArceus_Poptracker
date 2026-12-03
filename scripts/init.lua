@@ -30,7 +30,12 @@ if not IS_ITEMS_ONLY then -- <--- use variant info to optimize loading
     -- Maps
     Tracker:AddMaps("maps/maps.jsonc")
     -- Locations
-    Tracker:AddLocations("locations/locations.jsonc")
+    Tracker:AddLocations("locations/ObsidianFieldlands.jsonc")
+    Tracker:AddLocations("locations/CrimsonMirelands.jsonc")
+    Tracker:AddLocations("locations/CobaltCoastlands.jsonc")
+    Tracker:AddLocations("locations/CoronetHighlands.jsonc")
+    Tracker:AddLocations("locations/AlabasterIcelands.jsonc")
+
 end
 
 -- Layout

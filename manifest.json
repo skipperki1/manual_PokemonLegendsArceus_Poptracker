@@ -3,21 +3,26 @@
   // it contains basic information about your pack
   // for more info on the manifest check: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md#manifest
   "name": "Pokemon Legends: Arceus Poptracker",
+<<<<<<< Updated upstream
   "game_name": "Manual_PLA_Miro",
   "package_version": "1.0.0.1",
+=======
+  "game_name": "manual_PLA_miro",
+  "package_version": "2.0.0.0",
+>>>>>>> Stashed changes
   "package_uid": "PokemonLegendsArceusTracker",
   "author": "skipperki1",
   "min_poptracker_version": "0.25.9",
   // put the version you tested against here!
   "target_poptracker_version": "0.32.0",
   "variants": {
-    //"standard": {
-      //"display_name": "Map Tracker",
-      //"flags": [
+    "standard": {
+      "display_name": "Map Tracker",
+      "flags": [
         // enables AP autotracking interface - remove if not needed
-        //"apmanual"
-      //]
-    //},
+        "apmanual"
+      ]
+    },
     "var_itemsonly": {
       "display_name": "Items Only",
       "flags": [

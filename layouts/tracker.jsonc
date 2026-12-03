@@ -40,21 +40,30 @@
           "type": "tabbed",
           "tabs": [
             {
-              "title": "Map 1",
+              "title": "Obsidian Fieldlands",
               "content": {
-                "type": "map",
-                "maps": [
-                  "map1"
-                ]
+               "type": "map",
+               "maps": [
+                "OFMain"
+               ]
               }
             },
             {
-              "title": "Map 2",
+              "title": "Crimson Mirelands",
               "content": {
-                "type": "map",
-                "maps": [
-                  "map2"
-                ]
+               "type": "map",
+               "maps": [
+                "CMMain"
+               ]
+              }
+            },
+            {
+              "title": "Cobalt Coastlands",
+              "content": {
+               "type": "map",
+               "maps": [
+                "CCMain"
+               ]
               }
             }
           ]
@@ -82,7 +91,7 @@
                 "type": "layout",
                 "h_alignment": "center",
                 "v_alignment": "center",
-                "key": "Locations"
+                "key": "LocationsHorizontal"
               }
             },
             {
@@ -94,7 +103,7 @@
                 "type": "layout",
                 "h_alignment": "center",
                 "v_alignment": "center",
-                "key": "Items"
+                "key": "ItemsHorizontal"
               }
             }
           ]
@@ -103,21 +112,30 @@
           "type": "tabbed",
           "tabs": [
             {
-              "title": "Map 1",
+              "title": "Obsidian Fieldlands",
               "content": {
-                "type": "map",
-                "maps": [
-                  "map1"
-                ]
+               "type": "map",
+               "maps": [
+                "OFMain"
+               ]
               }
             },
             {
-              "title": "Map 2",
+              "title": "Crimson Mirelands",
               "content": {
-                "type": "map",
-                "maps": [
-                  "map2"
-                ]
+               "type": "map",
+               "maps": [
+                "CMMain"
+               ]
+              }
+            },
+            {
+              "title": "Cobalt Coastlands",
+              "content": {
+               "type": "map",
+               "maps": [
+                "CCMain"
+               ]
               }
             }
           ]

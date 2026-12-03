@@ -1,0 +1,3148 @@
+// Check Logic.lua for the $functions and brief explanations
+
+[
+  {
+    "name": "Non-Fish",
+    "chest_unopened_img": "images/items/Uncaught.png",
+    "chest_opened_img": "images/items/Caught.png",
+    "children": [
+      {
+        "name": "Rowlet",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,CHAcc,CHDisto",
+          "$rate2,$Cakes|H|G|B,CHAcc,CHDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "map1",
+            "x": 1750,
+            "y": 700
+          },
+          {
+            "map": "map2",
+            "x": 1000,
+            "y": 500
+          }
+        ]
+      },
+      {
+        "name": "Dartrix",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,CHAcc,CHDisto",
+          "$rate4,$Cakes|H|G|B,CHAcc,CHDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Decidueye",
+        "access_rules": [
+          "$rate5,$Cakes|H|G|B,CHAcc,CHDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Cyndaquil",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CMAcc,CMDisto",
+          "$rate3,$Cakes|M|G|B,CMAcc,CMDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Quilava",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,CMAcc,CMDisto",
+          "$rate4,$Cakes|M|G|B,CMAcc,CMDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Typhlosion",
+        "access_rules": [
+          "$rate5,$Cakes|M|G|B,CMAcc,CMDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Starly",
+        "access_rules": [
+          "OFAcc",
+          "CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Staravia",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc",
+          "$rate2,$ProgBalls|2,Food1,CCAcc",
+          "$rate2,$Cakes|H|G|B,OFAcc",
+          "$rate2,$Cakes|H|G|B,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Staraptor",
+        "access_rules": [
+          "$rate2,$ProgBalls|7,Food3,Stun1,OFAcc,Sneasler",
+          "$rate2,$ProgBalls|7,Food3,Stun1,OFAcc,Braviary",
+          "$rate2,$ProgBalls|7,Food3,Stun1,OFAcc,Featherball3",
+          "$rate2,$ProgBalls|7,Food3,Stun1,CCAcc",
+          "$rate2,$Cakes|H|G|B,OFAcc,Sneasler",
+          "$rate2,$Cakes|H|G|B,OFAcc,Braviary",
+          "$rate2,$Cakes|H|G|B,OFAcc,Featherball3",
+          "$rate2,$Cakes|H|G|B,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Shinx",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Luxio",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|M|G|B,OFAcc",
+          "$rate3,$Cakes|M|G|B,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Luxray",
+        "access_rules": [
+          "$rate5,$Cakes|M|G|B,OFAcc",
+          "$rate5,$Cakes|M|G|B,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Wurmple",
+        "access_rules": [
+          "$rate1,OFAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Silcoon",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc",
+          "$rate2,$Cakes|M|H|G|B,OFAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Beautifly",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc",
+          "$rate2,$Cakes|M|H|G|B,OFAcc",
+          "$rate2,$ProgBalls|2,Food1,CCAcc",
+          "$rate2,$Cakes|M|H|G|B,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Cascoon",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc",
+          "$rate2,$Cakes|M|H|G|B,OFAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Dustox",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc",
+          "$rate2,$Cakes|M|H|G|B,OFAcc",
+          "$rate2,$ProgBalls|2,Food1,CCAcc",
+          "$rate2,$Cakes|M|H|G|B,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Ponyta",
+        "access_rules": [
+          "$rate1,OFAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Rapidash",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,Stun1,OFAcc",
+          "$rate3,$ProgBalls|4,Food2,AIAcc,AIDisto",
+          "$rate3,$Cakes|M|G|B,Stun1,OFAcc",
+          "$rate3,$Cakes|M|G|B,AIAcc,AIDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Jolteon",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,CHAcc,CHDisto",
+          "$rate4,$Cakes|M|G|B,CHAcc,CHDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Flareon",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,CMAcc,CMDisto",
+          "$rate4,$Cakes|M|G|B,CMAcc,CMDisto",
+          "$rate4,$ProgBalls|7,Food3,Stun1,CCAcc,CCDisto",
+          "$rate4,$Cakes|M|G|B,CCAcc,CCDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Espeon",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,AIAcc,AIDisto",
+          "$rate4,$Cakes|M|G|B,AIAcc,AIDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Umbreon",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,CMAcc,CMDisto",
+          "$rate4,$Cakes|M|G|B,CMAcc,CMDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Leafeon",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,OFAcc,OFDisto",
+          "$rate4,$Cakes|M|G|B,OFAcc,OFDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Glaceon",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,AIAcc,AIDisto",
+          "$rate4,$Cakes|M|G|B,AIAcc,AIDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Sylveon",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,OFAcc,OFDisto",
+          "$rate4,$Cakes|M|G|B,OFAcc,OFDisto",
+          "$rate4,$ProgBalls|7,Food3,Stun1,CHAcc,CHDisto",
+          "$rate4,$Cakes|M|G|B,CHAcc,CHDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Zubat",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CMAcc",
+          "$rate1,CHAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Golbat",
+        "access_rules": [
+          "$rate2,$Progballs|2,Food1,OFAcc",
+          "$rate2,$Progballs|2,Food1,CMAcc",
+          "$rate2,$Progballs|2,Food1,CHAcc",
+          "$rate2,$Progballs|2,Food1,AIAcc",
+          "$rate2,$Cakes|H|G|B,OFAcc",
+          "$rate2,$Cakes|H|G|B,CMAcc",
+          "$rate2,$Cakes|H|G|B,CHAcc",
+          "$rate2,$Cakes|H|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Crobat",
+        "access_rules": [
+          "$rate4,$Progballs|7,Food3,Stun2,CHAcc,Basculegion",
+          "$rate4,$Progballs|7,Food3,Stun2,CHAcc,Sneasler",
+          "$rate4,$Progballs|7,Food3,Stun2,CHAcc,Braviary",
+          "$rate4,$Progballs|7,Food3,Stun1,AIAcc,Featherball3,Sneasler",
+          "$rate4,$Progballs|7,Food3,Stun1,AIAcc,Featherball3,Braviary",
+          "$rate4,$Cakes|H|G|B,Stun2,CHAcc,Basculegion",
+          "$rate4,$Cakes|H|G|B,Stun2,CHAcc,Sneasler",
+          "$rate4,$Cakes|H|G|B,Stun2,CHAcc,Braviary",
+          "$rate4,$Cakes|H|G|B,AIAcc,Featherball3,Sneasler",
+          "$rate4,$Cakes|H|G|B,AIAcc,Featherball3,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Drifloon",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CCAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Drifblim",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc",
+          "$rate3,$ProgBalls|4,Food2,CMAcc,CMDisto",
+          "$rate3,$ProgBalls|4,Food2,CCAcc",
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|M|B,OFAcc",
+          "$rate3,$Cakes|M|B,CMAcc,CMDisto",
+          "$rate3,$Cakes|M|B,CCAcc",
+          "$rate3,$Cakes|M|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Kricketot",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CMAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Kricketune",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc",
+          "$rate2,$ProgBalls|2,Food1,CMAcc",
+          "$rate2,$Cakes|M|H|G|B,OFAcc",
+          "$rate2,$Cakes|M|H|G|B,CMAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Burmy (Plant Cloak)",
+        "access_rules": [
+          "$rate1,OFAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Burmy (Sand Cloak)",
+        "access_rules": [
+          "$rate1,CMAcc",
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Burmy (Trash Cloak)",
+        "access_rules": [
+          "$rate1,CCAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Wormadam (Plant Cloak)",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc",
+          "$rate3,$Cakes|M|H|G|B,OFAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Wormadam (Sand Cloak)",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CMAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|M|H|G|B,CMAcc",
+          "$rate3,$Cakes|M|H|G|B,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Wormadam (Trash Cloak)",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CCAcc",
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|M|H|G|B,CCAcc",
+          "$rate3,$Cakes|M|H|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Mothim",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc",
+          "$rate3,$ProgBalls|4,Food2,CCAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|M|H|G|B,OFAcc",
+          "$rate3,$Cakes|M|H|G|B,CCAcc",
+          "$rate3,$Cakes|M|H|G|B,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Geodude",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CMAcc",
+          "$rate1,CCAcc",
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Graveler",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,Stun1,OFAcc",
+          "$rate2,$ProgBalls|2,Food1,CMAcc",
+          "$rate2,$ProgBalls|2,Food1,CCAcc",
+          "$rate2,$ProgBalls|2,Food1,CHAcc",
+          "$rate2,$Cakes|S,Stun1,OFAcc",
+          "$rate2,$Cakes|S,CMAcc",
+          "$rate2,$Cakes|S,CCAcc",
+          "$rate2,$Cakes|S,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Golem",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun2,CHAcc",
+          "$rate4,$Cakes|S,Stun2,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Stantler",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CCAcc",
+          "$rate1,CHAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Wyrdeer",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc",
+          "$rate3,$Cakes|M|G|B,OFAcc",
+          "$rate3,$ProgBalls|4,Food2,CCAcc",
+          "$rate3,$Cakes|M|G|B,CCAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|M|G|B,CHAcc",
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|M|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Munchlax",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Snorlax",
+        "access_rules": [
+          "$rate5,$Cakes|H|G|B,OFAcc,Stun2",
+          "$rate5,$Cakes|H|G|B,CMAcc,CMDisto",
+          "$rate5,$Cakes|H|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Paras",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CMAcc",
+          "$rate1,CCAcc",
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Parasect",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,Stun1,OFAcc",
+          "$rate3,$ProgBalls|4,Food2,CMAcc",
+          "$rate3,$ProgBalls|4,Food2,CCAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|M|H|G|B|S,Stun1,OFAcc",
+          "$rate3,$Cakes|M|H|G|B|S,CMAcc",
+          "$rate3,$Cakes|M|H|G|B|S,CCAcc",
+          "$rate3,$Cakes|M|H|G|B|S,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Pichu",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CMAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Pikachu",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc",
+          "$rate2,$ProgBalls|2,Food1,CMAcc",
+          "$rate2,$ProgBalls|2,Food1,CCAcc",
+          "$rate2,$ProgBalls|2,Food1,AIAcc,AIDisto",
+          "$rate2,$Cakes|M|H|G|B,OFAcc",
+          "$rate2,$Cakes|M|H|G|B,CMAcc",
+          "$rate2,$Cakes|M|H|G|B,CCAcc",
+          "$rate2,$Cakes|M|H|G|B,AIAcc,AIDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Raichu",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,CMAcc,Sneasler",
+          "$rate4,$ProgBalls|7,Food3,Stun1,CMAcc,Braviary",
+          "$rate4,$Cakes|M|H|G|B,CMAcc,Sneasler",
+          "$rate4,$Cakes|M|H|G|B,CMAcc,Braviary",
+          "$rate4,$ProgBalls|7,Food3,Stun1,AIAcc,AIDisto",
+          "$rate4,$Cakes|M|H|G|B,AIAcc,AIDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Abra",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc",
+          "$rate2,$Cakes|M|H|G|B,OFAcc",
+          "$rate2,$ProgBalls|2,Food1,AIAcc",
+          "$rate2,$Cakes|M|H|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Kadabra",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc",
+          "$rate2,$Cakes|M|H|G|B,OFAcc",
+          "$rate2,$ProgBalls|2,Food1,CCAcc,CCDisto",
+          "$rate2,$Cakes|M|H|G|B,CCAcc,CCDisto",
+          "$rate2,$ProgBalls|2,Food1,AIAcc",
+          "$rate2,$Cakes|M|H|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Alakazam",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun2,OFAcc",
+          "$rate4,$Cakes|M|H|G|B,Stun2,OFAcc",
+          "$rate4,$ProgBalls|7,Food3,Stun1,CCAcc,CCDisto",
+          "$rate4,$Cakes|M|H|G|B,CCAcc,CCDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Chimchar",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc",
+          "$rate2,$Cakes|M|H|G|B,OFAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Monferno",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,OFAcc",
+          "$rate4,$Cakes|M|H|G|B,OFAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Infernape",
+        "access_rules": [
+          "$rate5,$Cakes|M|H|G|B,Stun2,OFAcc,Basculegion",
+          "$rate5,$Cakes|M|H|G|B,Stun2,OFAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Buneary",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Lopunny",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,Stun1,OFAcc",
+          "$rate3,$Cakes|M|H|G|B,Stun1,OFAcc",
+          "$rate3,$ProgBalls|4,Food2,CMAcc,CMDisto",
+          "$rate3,$Cakes|M|H|G|B,CMAcc,CMDisto",
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|M|H|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Cherubi",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CMAcc",
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Cherrim",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc",
+          "$rate3,$Cakes|M|H|S,OFAcc",
+          "$rate3,$ProgBalls|4,Food2,CMAcc",
+          "$rate3,$Cakes|M|H|S,CMAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|M|H|S,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Psyduck",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CMAcc",
+          "$rate1,CCAcc",
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Golduck",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CMAcc",
+          "$rate3,$Cakes|M|G|B,CMAcc",
+          "$rate3,$ProgBalls|4,Food2,CCAcc",
+          "$rate3,$Cakes|M|G|B,CCAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|M|G|B,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Combee",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CMAcc",
+          "$rate1,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Vespiquen",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CMAcc",
+          "$rate3,$Cakes|M|H|G|B,CMAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Scyther",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc",
+          "$rate2,$Cakes|M|H|G|B,OFAcc",
+          "$rate2,$ProgBalls|2,Food1,CHAcc",
+          "$rate2,$Cakes|M|H|G|B,CHAcc",
+          "$rate2,$ProgBalls|2,Food1,AIAcc,AIDisto",
+          "$rate2,$Cakes|M|H|G|B,AIAcc,AIDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Kleavor",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc,BlackAugurite",
+          "$rate2,$Cakes|M|H|G|B,OFAcc,BlackAugurite",
+          "$rate2,$ProgBalls|2,Food1,CHAcc,BlackAugurite",
+          "$rate2,$Cakes|M|H|G|B,CHAcc,BlackAugurite",
+          "$rate2,$ProgBalls|2,Food1,AIAcc,AIDisto,BlackAugurite",
+          "$rate2,$Cakes|M|H|G|B,AIAcc,AIDisto,BlackAugurite"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Scizor",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,AIAcc,AIDisto",
+          "$rate4,$Cakes|M|H|G|B,AIAcc,AIDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Heracross",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun2,OFAcc",
+          "$rate4,$Cakes|M|H|G|B,Stun2,OFAcc",
+          "$rate4,$ProgBalls|7,Food3,Stun1,CMAcc,CMDisto",
+          "$rate4,$Cakes|M|H|G|B,CMAcc,CMDisto",
+          "$rate4,$ProgBalls|7,Food3,Stun1,CHAcc",
+          "$rate4,$Cakes|M|H|G|B,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Mime Jr.",
+        "access_rules": [
+          "$rate1,OFAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Mr. Mime",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc",
+          "$rate3,$Cakes|M|H|G|B,OFAcc",
+          "$rate3,$ProgBalls|4,Food2,CCAcc,CCDisto",
+          "$rate3,$Cakes|M|H|G|B,CCAcc,CCDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Aipom",
+        "access_rules": [
+          "$rate1,OFAcc,Basculegion",
+          "$rate1,OFAcc,Braviary",
+          "$rate1,CCAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Ambipom",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CCAcc",
+          "$rate3,$Cakes|M|G|B,CCAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,CHDisto",
+          "$rate3,$Cakes|M|G|B,CHAcc,CHDisto",
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|M|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Happiny",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc",
+          "$rate2,$Cakes|H,OFAcc",
+          "$rate2,$ProgBalls|2,Food1,CCAcc",
+          "$rate2,$Cakes|H,CCAcc",
+          "$rate2,$ProgBalls|2,Food1,AIAcc",
+          "$rate2,$Cakes|H,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Chansey",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,OFAcc,Sneasler",
+          "$rate4,$ProgBalls|7,Food3,Stun1,OFAcc,Braviary",
+          "$rate4,$Cakes|H,OFAcc,Sneasler",
+          "$rate4,$Cakes|H,OFAcc,Braviary",
+          "$rate4,$ProgBalls|7,Food3,Stun1,CCAcc",
+          "$rate4,$Cakes|H,CCAcc",
+          "$rate4,$ProgBalls|7,Food3,Stun1,AIAcc",
+          "$rate4,$Cakes|H,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Blissey",
+        "access_rules": [
+          "$rate4,$Cakes|H,Stun2,OFAcc,Sneasler",
+          "$rate4,$Cakes|H,Stun2,OFAcc,Braviary",
+          "$rate4,$Cakes|H,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Budew",
+        "access_rules": [
+          "$rate1,CMAcc",
+          "$rate1,CHAcc,Sneasler",
+          "$rate1,CHAcc,Braviary",
+          "$rate1,CHAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Roselia",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CMAcc",
+          "$rate3,$Cakes|M|H|S,CMAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,Sneasler",
+          "$rate3,$Cakes|M|H|S,CHAcc,Sneasler",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,Braviary",
+          "$rate3,$Cakes|M|H|S,CHAcc,Braviary",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,Basculegion",
+          "$rate3,$Cakes|M|H|S,CHAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Roserade",
+        "access_rules": [
+          "$rate5,$Cakes|M|H|S,Stun2,CMAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Carnivine",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,CMAcc",
+          "$rate2,$Cakes|M|S,CMAcc",
+          "$rate2,$ProgBalls|2,Food1,CCAcc,CCDisto",
+          "$rate2,$Cakes|M|S,CCAcc,CCDisto",
+          "$rate2,$ProgBalls|2,Food1,CHAcc",
+          "$rate2,$Cakes|M|S,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Petilil",
+        "access_rules": [
+          "$rate1,CMAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Lilligant",
+        "access_rules": [
+          "$rate1,CMAcc,SunStone"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Tangela",
+        "access_rules": [
+          "$rate1,CMAcc",
+          "$rate1,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Tangrowth",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,Stun1,CMAcc",
+          "$rate3,$Cakes|M|S,Stun1,CMAcc",
+          "$rate3,$ProgBalls|4,Food2,AIAcc,AIDisto",
+          "$rate3,$Cakes|M|S,AIAcc,AIDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Ralts",
+        "access_rules": [
+          "$rate1,CMAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Kirlia",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CMAcc",
+          "$rate3,$Cakes|M|H|G|B,CMAcc",
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|M|H|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Gardevoir",
+        "access_rules": [
+          "$rate5,$Cakes|M|H|G|B,Stun2,AIAcc,Basculegion",
+          "$rate5,$Cakes|M|H|G|B,Stun2,AIAcc,Sneasler",
+          "$rate5,$Cakes|M|H|G|B,Stun2,AIAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Gardevoir",
+        "access_rules": [
+          "$rate5,$Cakes|M|H|G|B,Stun2,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Yanma",
+        "access_rules": [
+          "$rate1,CMAcc",
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Yanmega",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,Stun1,CMAcc",
+          "$rate3,$Cakes|M|H|G|B,Stun1,CMAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|M|H|G|B,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Pachirisu",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,CMAcc",
+          "$rate2,$Cakes|M|H|G|B,CMAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Stunky",
+        "access_rules": [
+          "$rate1,CMAcc",
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Skuntank",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,CMAcc",
+          "$rate2,$Cakes|M|G|B,CMAcc",
+          "$rate2,$ProgBalls|2,Food1,CCAcc,CCDisto",
+          "$rate2,$Cakes|M|G|B,CCAcc,CCDisto",
+          "$rate2,$ProgBalls|2,Food1,CHAcc",
+          "$rate2,$Cakes|M|G|B,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Teddiursa",
+        "access_rules": [
+          "$rate1,CMAcc",
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Ursaring",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc,OFDisto",
+          "$rate3,$Cakes|M|G|B,OFAcc,OFDisto",
+          "$rate3,$ProgBalls|4,Food2,CMAcc",
+          "$rate3,$Cakes|M|G|B,CMAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|M|G|B,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Ursaluna",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc,OFDisto,PeatBlock",
+          "$rate3,$Cakes|M|G|B,OFAcc,OFDisto,PeatBlock",
+          "$rate3,$ProgBalls|4,Food2,CMAcc,PeatBlock",
+          "$rate3,$Cakes|M|G|B,CMAcc,PeatBlock",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,PeatBlock",
+          "$rate3,$Cakes|M|G|B,CHAcc,PeatBlock"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Onix",
+        "access_rules": [
+          "$rate1,OFAcc,OFDisto",
+          "$rate1,CMAcc",
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Steelix",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc,OFDisto",
+          "$rate3,$Cakes|S,OFAcc,OFDisto",
+          "$rate3,$ProgBalls|4,Food2,Stun1,CHAcc",
+          "$rate3,$Cakes|S,Stun1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Rhyhorn",
+        "access_rules": [
+          "$rate1,CMAcc",
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Rhydon",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CCAcc,CCDisto",
+          "$rate3,$Cakes|M|H|G|B,CCAcc,CCDisto",
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|M|H|G|B,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Rhyperior",
+        "access_rules": [
+          "$rate5,$Cakes|M|H|G|B,CCAcc,CCDisto",
+          "$rate5,$Cakes|M|H|G|B,Stun2,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Bonsly",
+        "access_rules": [
+          "$rate1,CMAcc",
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Sudowoodo",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CMAcc",
+          "$rate3,$Cakes|S,CMAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|S,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Lickitung",
+        "access_rules": [
+          "$rate1,OFAcc,OFDisto",
+          "$rate1,CMAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Lickilicky",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc,OFDisto",
+          "$rate3,$Cakes|H|G|B,OFAcc,OFDisto",
+          "$rate3,$ProgBalls|4,Food2,Stun1,CMAcc",
+          "$rate3,$Cakes|H|G|B,Stun1,CMAcc",
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|H|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Togepi",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,CMAcc",
+          "$rate2,$Cakes|H|G|B,CMAcc",
+          "$rate2,$ProgBalls|2,Food1,CCAcc",
+          "$rate2,$Cakes|H|G|B,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Togetic",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,Featherball3,CMAcc",
+          "$rate4,$Cakes|H|G|B,Featherball3,CMAcc",
+          "$rate4,$ProgBalls|7,Food3,Stun1,CCAcc,Basculegion",
+          "$rate4,$ProgBalls|7,Food3,Stun1,CCAcc,Braviary",
+          "$rate4,$Cakes|H|G|B,CCAcc,Basculegion",
+          "$rate4,$Cakes|H|G|B,CCAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Togekiss",
+        "access_rules": [
+          "$rate5,$Cakes|H|G|B,Featherball1,OFAcc,Sneasler",
+          "$rate5,$Cakes|H|G|B,Featherball1,OFAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Porygon",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,CMAcc,CMDisto",
+          "$rate2,$Cakes|S,CMAcc,CMDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Porygon2",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,CMAcc,CMDisto",
+          "$rate4,$Cakes|S,CMAcc,CMDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Porygon-Z",
+        "access_rules": [
+          "$rate5,$Cakes|S,CMAcc,CMDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Gastly",
+        "access_rules": [
+          "$rate1,CMAcc",
+          "$rate1,CHAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Haunter",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc,OFDisto",
+          "$rate2,$Cakes|M|B,OFAcc,OFDisto",
+          "$rate2,$ProgBalls|2,Food1,CMAcc",
+          "$rate2,$Cakes|M|B,CMAcc",
+          "$rate2,$ProgBalls|2,Food1,CHAcc",
+          "$rate2,$Cakes|M|B,CHAcc",
+          "$rate2,$ProgBalls|2,Food1,AIAcc",
+          "$rate2,$Cakes|M|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Gengar",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,OFAcc,OFDisto",
+          "$rate4,$Cakes|M|B,OFAcc,OFDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Murkrow",
+        "access_rules": [
+          "$rate1,CMAcc",
+          "$rate1,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Honchkrow",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,Stun1,CMAcc",
+          "$rate3,$Cakes|H|G|B,Stun1,CMAcc",
+          "$rate3,$ProgBalls|4,Food2,Featherball1,CCAcc",
+          "$rate3,$Cakes|H|G|B,Featherball1,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Unown",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,CMAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Skorupi",
+        "access_rules": [
+          "$rate1,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Drapion",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,Stun1,CCAcc",
+          "$rate3,$Cakes|M|H|G|B,Stun1,CCAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,CHDisto",
+          "$rate3,$Cakes|M|H|G|B,CHAcc,CHDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Growlithe",
+        "access_rules": [
+          "$rate1,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Arcanine",
+        "access_rules": [
+          "$rate1,CCAcc,FireStone"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Glameow",
+        "access_rules": [
+          "$rate1,CCAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Purugly",
+        "access_rules": [
+          "$rate2,$ProgBalls|4,Food1,CCAcc",
+          "$rate2,$Cakes|M|G|B,CCAcc",
+          "$rate2,$ProgBalls|4,Food1,AIAcc",
+          "$rate2,$Cakes|M|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Machop",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CCAcc",
+          "$rate1,CHAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Machoke",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc,Sneasler",
+          "$rate2,$ProgBalls|2,Food1,OFAcc,Braviary",
+          "$rate2,$Cakes|M|H|G|B,OFAcc,Sneasler",
+          "$rate2,$Cakes|M|H|G|B,OFAcc,Braviary",
+          "$rate2,$ProgBalls|2,Food1,CCAcc",
+          "$rate2,$Cakes|M|H|G|B,CCAcc",
+          "$rate2,$ProgBalls|2,Food1,CHAcc",
+          "$rate2,$Cakes|M|H|G|B,CHAcc",
+          "$rate2,$ProgBalls|2,Food1,AIAcc",
+          "$rate2,$Cakes|M|H|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Machamp",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun2,AIAcc",
+          "$rate4,$Cakes|M|H|G|B,Stun2,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Chatot",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CCAcc",
+          "$rate3,$Cakes|H|G|B,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Duskull",
+        "access_rules": [
+          "$rate1,CCAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Dusclops",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CCAcc",
+          "$rate3,$Cakes|M|B,CCAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,CHDisto",
+          "$rate3,$Cakes|M|B,CHAcc,CHDisto",
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|M|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Dusknoir",
+        "access_rules": [
+          "$rate5,$Cakes|M|B,Stun2,CCAcc",
+          "$rate5,$Cakes|M|B,CHAcc,CHDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Vulpix",
+        "access_rules": [
+          "$rate1,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Ninetales",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,Stun2,CCAcc,Braviary",
+          "$rate3,$ProgBalls|4,Food2,Stun2,CCAcc,Basculegion,Sneasler",
+          "$rate3,$ProgBalls|4,Food2,Stun2,CCAcc,CCMAWarp,Sneasler",
+          "$rate3,$ProgBalls|9,Food2,Stun2,CCAcc,Basculegion",
+          "$rate3,$ProgBalls|9,Food2,Stun2,CCAcc,CCMAWarp",
+          "$rate3,$Cakes|M|G|B,Stun2,CCAcc,Braviary",
+          "$rate3,$Cakes|M|G|B,Stun2,CCAcc,Basculegion,Sneasler",
+          "$rate3,$Cakes|M|G|B,Stun2,CCAcc,CCMAWarp,Sneasler",
+          "$rate3,$ProgBalls|9,$Cakes|M|G|B,Stun2,CCAcc,Basculegion",
+          "$rate3,$ProgBalls|9,$Cakes|M|G|B,Stun2,CCAcc,CCMAWarp"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Magby",
+        "access_rules": [
+          "$rate1,CCAcc,Braviary",
+          "$rate1,CCAcc,Basculegion",
+          "$rate1,CCAcc,CCMAWarp"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Magmar",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Braviary",
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Basculegion",
+          "$rate3,$ProgBalls|4,Food2,CCAcc,CCMAWarp",
+          "$rate3,$Cakes|M|H|G|B,CCAcc,Braviary",
+          "$rate3,$Cakes|M|H|G|B,CCAcc,Basculegion",
+          "$rate3,$Cakes|M|H|G|B,CCAcc,CCMAWarp",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,CHDisto",
+          "$rate3,$Cakes|M|H|G|B,CHAcc,CHDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Magmortar",
+        "access_rules": [
+          "$rate5,$Cakes|M|H|G|B,CHAcc,CHDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Magnemite",
+        "access_rules": [
+          "$rate1,CCAcc,CCDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Magneton",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CCAcc,CCDisto",
+          "$rate3,$Cakes|S,CCAcc,CCDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Magnezone",
+        "access_rules": [
+          "$rate5,$Cakes|S,CCAcc,CCDisto",
+          "$rate5,$Cakes|S,Featherball3,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Bronzor",
+        "access_rules": [
+          "$rate1,CHAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Bronzong",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|S,CHAcc",
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|S,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Elekid",
+        "access_rules": [
+          "$rate1,CHAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Electabuzz",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|M|H|G|B,CHAcc",
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|M|H|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Electivire",
+        "access_rules": [
+          "$rate5,$Cakes|M|H|G|B,Stun2,CHAcc",
+          "$rate5,$Cakes|M|H|G|B,AIAcc,AIDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Gligar",
+        "access_rules": [
+          "$rate1,CHAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Gliscor",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,Stun1,CHAcc",
+          "$rate3,$Cakes|M|H|G|B,Stun1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Nosepass",
+        "access_rules": [
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Probopass",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,Stun1,CHAcc",
+          "$rate3,$Cakes|S|,Stun1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Voltorb",
+        "access_rules": [
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Electrode",
+        "access_rules": [
+          "$rate1,CHAcc,LeafStone"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Chingling",
+        "access_rules": [
+          "$rate1,CHAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Chimecho",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|M|B,CHAcc",
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|M|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Misdreavus",
+        "access_rules": [
+          "$rate1,CHAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Mismagius",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,Stun1,CHAcc",
+          "$rate3,$Cakes|M|B,Stun1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Cleffa",
+        "access_rules": [
+          "$rate1,CHAcc,Basculegion",
+          "$rate1,CHAcc,Sneasler",
+          "$rate1,CHAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Clefairy",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CHAcc,Basculegion",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,Sneasler",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,Braviary",
+          "$rate3,$Cakes|H,CHAcc,Basculegion",
+          "$rate3,$Cakes|H,CHAcc,Sneasler",
+          "$rate3,$Cakes|H,CHAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Clefable",
+        "access_rules": [
+          "$rate5,$Cakes|H,Stun2,CHAcc,Basculegion",
+          "$rate5,$Cakes|H,Stun2,CHAcc,Sneasler",
+          "$rate5,$Cakes|H,Stun2,CHAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Sneasel (Hisuian)",
+        "access_rules": [
+          "$rate1,CHAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Sneasel (Johtonian)",
+        "access_rules": [
+          "$rate1,OFAcc,OFDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Sneasel (Hisuian)",
+        "access_rules": [
+          "$rate1,CHAcc,RazorClaw",
+          "$rate1,AIAcc,RazorClaw"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Weavile",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc,OFDisto",
+          "$rate3,$Cakes|M|G|B,OFAcc,OFDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Snorunt",
+        "access_rules": [
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Glalie",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|H|S,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Froslass",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|H|S,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Cranidos",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,CHAcc,CHDisto",
+          "$rate2,$Cakes|H|G|B,CHAcc,CHDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Rampardos",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,CHAcc,CHDisto",
+          "$rate4,$Cakes|H|G|B,CHAcc,CHDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Shieldon",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,CHAcc,CHDisto",
+          "$rate2,$Cakes|H|G|B,CHAcc,CHDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Bastiodon",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,CHAcc,CHDisto",
+          "$rate4,$Cakes|H|G|B,CHAcc,CHDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Swinub",
+        "access_rules": [
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Piloswine",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|M|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Mamoswine",
+        "access_rules": [
+          "$rate3,$Cakes|M|G|B,Stun2,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Snover",
+        "access_rules": [
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Abomasnow",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|M|H|G|B|S,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Zorua",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,AIAcc",
+          "$rate2,$Cakes|M|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Zoroark",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,AIAcc",
+          "$rate4,$Cakes|M|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Rufflet",
+        "access_rules": [
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Braviary",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,Featherball1,AIAcc",
+          "$rate3,$Cakes|H|G|B,Featherball1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Riolu",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,AIAcc",
+          "$rate2,$Cakes|M|H|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Lucario",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,AIAcc",
+          "$rate4,$Cakes|M|H|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fish-Adjacent",
+    "chest_unopened_img": "images/items/Uncaught.png",
+    "chest_opened_img": "images/items/Caught.png",
+    "children": [
+      {
+        "name": "Bidoof",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CMAcc",
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Eevee",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc",
+          "$rate2,$Cakes|M|G|B,OFAcc",
+          "$rate2,$ProgBalls|2,Food1,CMAcc,CMDisto",
+          "$rate2,$Cakes|M|G|B,CMAcc,CMDisto",
+          "$rate2,$ProgBalls|2,Food1,CCAcc",
+          "$rate2,$Cakes|M|G|B,CCAcc",
+          "$rate2,$ProgBalls|2,Food1,CHAcc,CHDisto",
+          "$rate2,$Cakes|M|G|B,CHAcc,CHDisto",
+          "$rate2,$ProgBalls|2,Food1,AIAcc",
+          "$rate2,$Cakes|M|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Croagunk",
+        "access_rules": [
+          "$rate1,CMAcc",
+          "$rate1,CHAcc,Sneasler",
+          "$rate1,CHAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Toxicroak",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc,OFDisto",
+          "$rate3,$Cakes|M|H|G|B,OFAcc,OFDisto",
+          "$rate3,$ProgBalls|4,Food2,CMAcc,Wyrdeer",
+          "$rate3,$Cakes|M|H|G|B,CMAcc,Wyrdeer",
+          "$rate3,$ProgBalls|4,Food2,CMAcc,Basculegion",
+          "$rate3,$Cakes|M|H|G|B,CMAcc,Basculegion",
+          "$rate3,$ProgBalls|4,Food2,CMAcc,Braviary",
+          "$rate3,$Cakes|M|H|G|B,CMAcc,Braviary",
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Sneasler",
+          "$rate3,$Cakes|M|H|G|B,CCAcc,Sneasler",
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Basculegion",
+          "$rate3,$Cakes|M|H|G|B,CCAcc,Basculegion",
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Braviary",
+          "$rate3,$Cakes|M|H|G|B,CCAcc,Braviary",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,Sneasler",
+          "$rate3,$Cakes|M|H|G|B,CHAcc,Sneasler",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,Braviary",
+          "$rate3,$Cakes|M|H|G|B,CHAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Hippopotas",
+        "access_rules": [
+          "$rate1,CMAcc",
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Hippowdon",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CMAcc",
+          "$rate3,$Cakes|M|G|B,CMAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|M|G|B,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Goomy",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,CMAcc,Wyrdeer",
+          "$rate2,$ProgBalls|2,Food1,CMAcc,Basculegion",
+          "$rate2,$ProgBalls|2,Food1,CMAcc,Braviary",
+          "$rate2,$Cakes|B,CMAcc,Wyrdeer",
+          "$rate2,$Cakes|B,CMAcc,Basculegion",
+          "$rate2,$Cakes|B,CMAcc,Braviary",
+          "$rate2,$ProgBalls|2,Food1,CHAcc,Sneasler",
+          "$rate2,$ProgBalls|2,Food1,CHAcc,Braviary",
+          "$rate2,$Cakes|B,CHAcc,Sneasler",
+          "$rate2,$Cakes|B,CHAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Sliggoo",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun2,CMAcc,Wyrdeer",
+          "$rate4,$Cakes|B,Stun2,CMAcc,Wyrdeer",
+          "$rate4,$ProgBalls|7,Food3,Stun2,CMAcc,Basculegion",
+          "$rate4,$Cakes|B,Stun2,CMAcc,Basculegion",
+          "$rate4,$ProgBalls|7,Food3,Stun2,CMAcc,Braviary",
+          "$rate4,$Cakes|B,Stun2,CMAcc,Braviary",
+          "$rate4,$ProgBalls|7,Food3,Stun1,CHAcc,Braviary",
+          "$rate4,$Cakes|B,CHAcc,Braviary",
+          "$rate4,$ProgBalls|7,Food3,Stun1,CHAcc,Sneasler",
+          "$rate4,$Cakes|B,CHAcc,Sneasler"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Goodra",
+        "access_rules": [
+          "$rate5,$Cakes|B,Stun2,CHAcc,Sneasler",
+          "$rate5,$Cakes|B,Stun2,CHAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Turtwig",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,CMAcc",
+          "$rate2,$Cakes|M|H|G|B|S,CMAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Grotle",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,CMAcc",
+          "$rate4,$Cakes|M|H|G|B|S,CMAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Torterra",
+        "access_rules": [
+          "$rate5,$Cakes|M|H|G|B|S,Stun2,CMAcc,Wyrdeer",
+          "$rate5,$Cakes|M|H|G|B|S,Stun2,CMAcc,Basculegion",
+          "$rate5,$Cakes|M|H|G|B|S,Stun2,CMAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Gible",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,CHAcc",
+          "$rate2,$Cakes|H|G|B,CHAcc",
+          "$rate2,$ProgBalls|2,Food1,AIAcc",
+          "$rate2,$Cakes|H|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Gabite",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun2,CHAcc",
+          "$rate4,$Cakes|H|G|B,Stun2,CHAcc",
+          "$rate4,$ProgBalls|7,Food3,Stun1,AIAcc",
+          "$rate4,$Cakes|H|G|B,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Garchomp",
+        "access_rules": [
+          "$rate5,$Cakes|H|G|B,Stun2,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Rotom",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,CHAcc",
+          "$rate4,$Cakes|M|B,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Bergmite",
+        "access_rules": [
+          "$rate1,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Avalugg",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,AIAcc",
+          "$rate3,$Cakes|H|G|B|S,AIAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fish",
+    "chest_unopened_img": "images/items/Uncaught.png",
+    "chest_opened_img": "images/items/Caught.png",
+    "children": [
+      {
+        "name": "Oshawott",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,AIAcc,AIDisto",
+          "$rate2,$Cakes|M|G|B,AIAcc,AIDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Dewott",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,AIAcc,AIDisto",
+          "$rate4,$Cakes|M|G|B,AIAcc,AIDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Samurott",
+        "access_rules": [
+          "$rate5,$Cakes|M|G|B,AIAcc,AIDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Bibarel",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,OFAcc",
+          "$rate2,$Cakes|M|G|B,OFAcc",
+          "$rate2,$ProgBalls|2,Food1,CMAcc",
+          "$rate2,$Cakes|M|G|B,CMAcc",
+          "$rate2,$ProgBalls|2,Food1,AIAcc",
+          "$rate2,$Cakes|M|G|B,AIAcc",
+          "$rate2,$ProgBalls|2,Food1,CCAcc,Basculegion",
+          "$rate2,$Cakes|M|G|B,CCAcc,Basculegion",
+          "$rate2,$ProgBalls|2,Food1,CCAcc,Sneasler",
+          "$rate2,$Cakes|M|G|B,CCAcc,Sneasler",
+          "$rate2,$ProgBalls|2,Food1,CCAcc,Braviary",
+          "$rate2,$Cakes|M|G|B,CCAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Vaporeon",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,CCAcc,CCDisto",
+          "$rate4,$Cakes|M|G|B,CCAcc,CCDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Buizel",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Floatzel",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc",
+          "$rate3,$Cakes|M|G|B,OFAcc",
+          "$rate3,$ProgBalls|4,Food2,CMAcc,CMDisto",
+          "$rate3,$Cakes|M|G|B,CMAcc,CMDisto",
+          "$rate3,$ProgBalls|4,Food2,CCAcc",
+          "$rate3,$Cakes|M|G|B,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Psyduck",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CMAcc",
+          "$rate1,CCAcc",
+          "$rate1,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Golduck",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CMAcc",
+          "$rate3,$Cakes|M|G|B,CMAcc",
+          "$rate3,$ProgBalls|4,Food2,CCAcc",
+          "$rate3,$Cakes|M|G|B,CCAcc",
+          "$rate3,$ProgBalls|4,Food2,CHAcc",
+          "$rate3,$Cakes|M|G|B,CHAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Magikarp",
+        "access_rules": [
+          "$rate1,OFAcc",
+          "$rate1,CHAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Gyarados",
+        "access_rules": [
+          "$rate5,$Cakes|G|B,OFAcc,Basculegion",
+          "$rate5,$Cakes|G|B,OFAcc,Featherball3",
+          "$rate5,$Cakes|G|B,CCAcc,Basculegion",
+          "$rate5,$Cakes|G|B,CHAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Shellos (West Sea)",
+        "access_rules": [
+          "$rate1,OFAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Shellos (East Sea)",
+        "access_rules": [
+          "$rate1,CCAcc,Basculegion",
+          "$rate1,CCAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Gastrodon (West Sea)",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc",
+          "$rate3,$Cakes|M|G|B,OFAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Gastrodon (East Sea)",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Basculegion",
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Braviary",
+          "$rate3,$Cakes|M|G|B,CCAcc,Basculegion",
+          "$rate3,$Cakes|M|G|B,CCAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Qwilfish",
+        "access_rules": [
+          "$rate1,OFAcc,Basculegion",
+          "$rate1,CCAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Overqwil",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,OFAcc,Basculegion",
+          "$rate3,$Cakes|G|B,OFAcc,Basculegion",
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Basculegion",
+          "$rate3,$Cakes|G|B,CCAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Barboach",
+        "access_rules": [
+          "$rate1,CMAcc,Basculegion",
+          "$rate1,CHAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Whiscash",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CMAcc,Basculegion",
+          "$rate3,$Cakes|G|B,CMAcc,Basculegion",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,Basculegion",
+          "$rate3,$Cakes|G|B,CHAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Spheal",
+        "access_rules": [
+          "$rate1,CCAcc"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Sealeo",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CCAcc",
+          "$rate3,$Cakes|M|G|B,CCAcc",
+          "$rate3,$ProgBalls|4,Food2,AIAcc,AIDisto",
+          "$rate3,$Cakes|M|G|B,AIAcc,AIDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Walrein",
+        "access_rules": [
+          "$rate5,$Cakes|M|G|B,CCAcc,Stun2",
+          "$rate5,$Cakes|M|G|B,CCAcc,Basculegion",
+          "$rate5,$Cakes|M|G|B,CCAcc,Sneasler",
+          "$rate5,$Cakes|M|G|B,CCAcc,Braviary",
+          "$rate5,$Cakes|M|G|B,AIAcc,AIDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Remoraid",
+        "access_rules": [
+          "$rate1,CCAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Octillery",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Stun1",
+          "$rate3,$Cakes|G|B,CCAcc,Stun1",
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Basculegion",
+          "$rate3,$Cakes|G|B,CCAcc,Basculegion",
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Sneasler",
+          "$rate3,$Cakes|G|B,CCAcc,Sneasler",
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Braviary",
+          "$rate3,$Cakes|G|B,CCAcc,Braviary",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,CHDisto",
+          "$rate3,$Cakes|G|B,CHAcc,CHDisto"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Piplup",
+        "access_rules": [
+          "$rate2,$ProgBalls|2,Food1,CCAcc,Basculegion",
+          "$rate2,$Cakes|M|G|B,CCAcc,Basculegion",
+          "$rate2,$ProgBalls|2,Food1,CCAcc,Sneasler",
+          "$rate2,$Cakes|M|G|B,CCAcc,Sneasler",
+          "$rate2,$ProgBalls|2,Food1,CCAcc,Braviary",
+          "$rate2,$Cakes|M|G|B,CCAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Prinplup",
+        "access_rules": [
+          "$rate4,$ProgBalls|7,Food3,Stun1,CCAcc,Basculegion",
+          "$rate4,$Cakes|M|G|B,CCAcc,Basculegion",
+          "$rate4,$ProgBalls|7,Food3,Stun1,CCAcc,Sneasler",
+          "$rate4,$Cakes|M|G|B,CCAcc,Sneasler",
+          "$rate4,$ProgBalls|7,Food3,Stun1,CCAcc,Braviary",
+          "$rate4,$Cakes|M|G|B,CCAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Empoleon",
+        "access_rules": [
+          "$rate5,$Cakes|M|G|B,Stun2,CCAcc,Basculegion",
+          "$rate5,$Cakes|M|G|B,Stun2,CCAcc,Sneasler",
+          "$rate5,$Cakes|M|G|B,Stun2,CCAcc,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Mantyke",
+        "access_rules": [
+          "$rate1,CCAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Mantine",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Basculegion",
+          "$rate3,$Cakes|G|B,CCAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Basculin",
+        "access_rules": [
+          "$rate1,CCAcc,Basculegion",
+          "$rate1,CHAcc,Basculegion",
+          "$rate1,AIAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Basculegion",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Basculegion",
+          "$rate3,$Cakes|G|B,CCAcc,Basculegion",
+          "$rate3,$ProgBalls|4,Food2,CHAcc,Basculegion",
+          "$rate3,$Cakes|G|B,CHAcc,Basculegion",
+          "$rate3,$ProgBalls|4,Food2,AIAcc,Basculegion",
+          "$rate3,$Cakes|G|B,AIAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Tentacool",
+        "access_rules": [
+          "$rate1,CCAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Tentacruel",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Basculegion",
+          "$rate3,$Cakes|G|B,CCAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Finneon",
+        "access_rules": [
+          "$rate1,CCAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Lumineon",
+        "access_rules": [
+          "$rate3,$ProgBalls|4,Food2,CCAcc,Basculegion",
+          "$rate3,$Cakes|G|B,CCAcc,Basculegion"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      },
+      {
+        "name": "Phione",
+        "access_rules": [
+          "$rate5,$Cakes|H|G|B,CCAcc,$ProgBalls|9,Stun2,Basculegion",
+          "$rate5,$Cakes|H|G|B,CCAcc,$ProgBalls|9,Stun2,Sneasler",
+          "$rate5,$Cakes|H|G|B,CCAcc,$ProgBalls|9,Stun2,Braviary"
+        ],
+        "sections": [
+          {
+            "name": "Catch!"
+          }
+        ]
+      }
+    ]
+  }
+]

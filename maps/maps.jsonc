@@ -1,15 +1,21 @@
 [
   //more info: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md#maps
   {
-    "name": "map1",
-    "location_size": 48,
-    "location_border_thickness": 4,
-    "img": "images/maps/map.png"
+    "name": "OFMain",
+    "location_size": 12,
+    "location_border_thickness": 3,
+    "img": "images/maps/OFMain.png"
   },
   {
-    "name": "map2",
-    "location_size": 48,
-    "location_border_thickness": 4,
-    "img": "images/maps/map_2.png"
+    "name": "CMMain",
+    "location_size": 12,
+    "location_border_thickness": 3,
+    "img": "images/maps/CMMain.png"
+  },
+  {
+    "name": "CCMain",
+    "location_size": 12,
+    "location_border_thickness": 3,
+    "img": "images/maps/CCMain.png"
   }
 ]
