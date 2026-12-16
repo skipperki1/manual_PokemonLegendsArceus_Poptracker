@@ -841,7 +841,7 @@
         ]
       },
       {
-        "name": "Ancient Quarry - Spawns",
+        "name": "Ancient Quarry - Spawns 1",
         "chest_unopened_img": "images/items/Uncaught.png",
         "chest_opened_img": "images/items/Caught.png",
         "sections": [
@@ -858,11 +858,99 @@
             "ref": "Celestica Trail - Spawns 1/Stunky"
           },
           {
-            "name": "Basculin",
-            "chest_unopened_img": "images/items/Pokemon/Basculin.png",
+            "name": "Skuntank",
+            "ref": "Celestica Trail - Spawns 1/Skuntank"
+          },
+          {
+            "name": "Bronzor",
+            "ref": "Celestica Ruins - Spawns 1/Bronzor - Day"
+          },
+          {
+            "name": "Bronzong",
+            "ref": "Celestica Ruins - Spawns 1/Bronzong - Day"
+          },
+          {
+            "name": "Croagunk",
+            "chest_unopened_img": "images/items/Pokemon/Croagunk.png",
             "access_rules": [
-              "$rate1,Basculegion"
+              "$rate1,Sneasler",
+              "$rate1,Braviary"
             ]
+          },
+          {
+            "name": "Toxicroak",
+            "chest_unopened_img": "images/items/Pokemon/Toxicroak.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2,Sneasler",
+              "$rate3,$ProgBalls|4,Food2,Braviary",
+              "$rate3,$Cakes|M|H|G|B,Sneasler",
+              "$rate3,$Cakes|M|H|G|B,Braviary"
+            ]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "CHMain",
+            "x": 211,
+            "y": 90
+          }
+        ]
+      },
+      {
+        "name": "Ancient Quarry - Spawns 2",
+        "chest_unopened_img": "images/items/Uncaught.png",
+        "chest_opened_img": "images/items/Caught.png",
+        "sections": [
+          {
+            "name": "Zubat - Night",
+            "chest_unopened_img": "images/items/Pokemon/Zubat.png",
+            "access_rules": [
+              "$rate1"
+            ]
+          },
+          {
+            "name": "Golbat - Night",
+            "chest_unopened_img": "images/items/Pokemon/Golbat.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1",
+              "$rate2,$Cakes|H|G|B"
+            ]
+          },
+          {
+            "name": "Goomy",
+            "chest_unopened_img": "images/items/Pokemon/Goomy.png",
+            "access_rules": [
+              "$rate2,$ProgBalls|2,Food1,Sneasler",
+              "$rate2,$Cakes|B,Sneasler",
+              "$rate2,$ProgBalls|2,Food1,Braviary",
+              "$rate2,$Cakes|B,Sneasler,Braviary"
+            ]
+          },
+          {
+            "name": "Sliggoo",
+            "chest_unopened_img": "images/items/Pokemon/SliggooH.png",
+            "access_rules": [
+              "$rate4,$ProgBalls|7,Food3,Stun1,Sneasler",
+              "$rate4,$Cakes|B,Sneasler",
+              "$rate4,$ProgBalls|7,Food3,Stun1,Braviary",
+              "$rate4,$Cakes|B,Braviary"
+            ]
+          },
+          {
+            "name": "Mothim",
+            "chest_unopened_img": "images/items/Pokemon/SliggooH.png",
+            "access_rules": [
+              "$rate3,$ProgBalls|4,Food2",
+              "$rate3,$Cakes|M|H|G|B"
+            ]
+          },
+          {
+            "name": "Burmy (Sand Cloak)",
+            "ref": "Cloudcap Pass - Spawns/Burmy (Sand Cloak)"
+          },
+          {
+            "name": "Wormadam (Sand Cloak)",
+            "ref": "Cloudcap Pass - Spawns/Wormadam (Sand Cloak)"
           }
         ],
         "map_locations": [
@@ -890,7 +978,7 @@
         "map_locations": [
           {
             "map": "CHMain",
-            "x": 292,
+            "x": 402,
             "y": 698,
             "shape": "trapezoid"
           }
